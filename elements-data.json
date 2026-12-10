@@ -1,17 +1,23 @@
 [
   {
-    "symbol":"Aktinoidid",
-    "series":["Actinoid"]
+    "symbol": "Aktinoidid",
+    "series": [
+      "Actinoid"
+    ]
   },
   {
-    "symbol":"Lantanoidid",
-    "series":["Lanthanoid"]
+    "symbol": "Lantanoidid",
+    "series": [
+      "Lanthanoid"
+    ]
   },
   {
     "atomic": 1,
     "symbol": "H",
     "weight": 1.008,
-    "series": ["Nonmetal"],
+    "series": [
+      "Nonmetal"
+    ],
     "melt": 14.01,
     "boil": 20.28,
     "electroneg": 2.2,
@@ -32,18 +38,20 @@
     "atomic": 2,
     "symbol": "He",
     "weight": 4.002602,
-    "series": ["Noble"],
+    "series": [
+      "Noble"
+    ],
     "melt": null,
     "boil": 4.22,
     "electroneg": 0,
     "radius_calculated": 31,
-    "discovered": 1895,
+    "discovered": 1868,
     "density_stp": 0.1785,
     "abundance": {
       "universe": 23,
       "solar": 23,
       "meteor": null,
-      "crust": 5.5e-7,
+      "crust": 5.5e-07,
       "ocean": 7.2e-10,
       "human": null
     },
@@ -53,7 +61,9 @@
     "atomic": 3,
     "symbol": "Li",
     "weight": 6.94,
-    "series": ["Alkali"],
+    "series": [
+      "Alkali"
+    ],
     "melt": 453.69,
     "boil": 1615,
     "electroneg": 0.98,
@@ -61,12 +71,12 @@
     "discovered": 1817,
     "density_stp": 535,
     "abundance": {
-      "universe": 6e-7,
-      "solar": 6e-9,
+      "universe": 6e-07,
+      "solar": 6e-09,
       "meteor": 0.00017,
       "crust": 0.0017,
-      "ocean": 0.000018,
-      "human": 0.000003
+      "ocean": 1.8e-05,
+      "human": 3e-06
     },
     "hardness_mohs": 0.6
   },
@@ -74,7 +84,9 @@
     "atomic": 4,
     "symbol": "Be",
     "weight": 9.0121831,
-    "series": ["Alkaline"],
+    "series": [
+      "Alkaline"
+    ],
     "melt": 1560,
     "boil": 2743,
     "electroneg": 1.57,
@@ -82,12 +94,12 @@
     "discovered": 1797,
     "density_stp": 1848,
     "abundance": {
-      "universe": 1e-7,
-      "solar": 1e-8,
-      "meteor": 0.0000029,
+      "universe": 1e-07,
+      "solar": 1e-08,
+      "meteor": 2.9e-06,
       "crust": 0.00019,
       "ocean": 6e-11,
-      "human": 4e-8
+      "human": 4e-08
     },
     "hardness_mohs": 5.5
   },
@@ -95,7 +107,9 @@
     "atomic": 5,
     "symbol": "B",
     "weight": 10.81,
-    "series": ["Metalloid"],
+    "series": [
+      "Metalloid"
+    ],
     "melt": 2348,
     "boil": 4273,
     "electroneg": 2.04,
@@ -103,12 +117,12 @@
     "discovered": 1808,
     "density_stp": 2460,
     "abundance": {
-      "universe": 1e-7,
-      "solar": 2e-7,
+      "universe": 1e-07,
+      "solar": 2e-07,
       "meteor": 0.00016,
       "crust": 0.00086,
       "ocean": 0.00044,
-      "human": 0.00007
+      "human": 7e-05
     },
     "hardness_mohs": 9.3
   },
@@ -116,7 +130,9 @@
     "atomic": 6,
     "symbol": "C",
     "weight": 12.011,
-    "series": ["Nonmetal"],
+    "series": [
+      "Nonmetal"
+    ],
     "melt": 3915,
     "boil": 3915,
     "electroneg": 2.55,
@@ -137,7 +153,9 @@
     "atomic": 7,
     "symbol": "N",
     "weight": 14.007,
-    "series": ["Nonmetal"],
+    "series": [
+      "Nonmetal"
+    ],
     "melt": 63.05,
     "boil": 77.36,
     "electroneg": 3.04,
@@ -149,7 +167,7 @@
       "solar": 0.1,
       "meteor": 0.14,
       "crust": 0.002,
-      "ocean": 0.00005,
+      "ocean": 5e-05,
       "human": 2.6
     },
     "hardness_mohs": null
@@ -158,12 +176,14 @@
     "atomic": 8,
     "symbol": "O",
     "weight": 15.999,
-    "series": ["Nonmetal"],
+    "series": [
+      "Nonmetal"
+    ],
     "melt": 54.8,
     "boil": 90.2,
     "electroneg": 3.44,
     "radius_calculated": 48,
-    "discovered": 1774,
+    "discovered": 1771,
     "density_stp": 1.429,
     "abundance": {
       "universe": 1,
@@ -179,16 +199,18 @@
     "atomic": 9,
     "symbol": "F",
     "weight": 18.99840316,
-    "series": ["Halogen"],
+    "series": [
+      "Halogen"
+    ],
     "melt": 53.5,
     "boil": 85.03,
     "electroneg": 3.98,
     "radius_calculated": 42,
-    "discovered": 1886,
+    "discovered": 1771,
     "density_stp": 1.696,
     "abundance": {
-      "universe": 0.00004,
-      "solar": 0.00005,
+      "universe": 4e-05,
+      "solar": 5e-05,
       "meteor": 0.0087,
       "crust": 0.054,
       "ocean": 0.00013,
@@ -200,7 +222,9 @@
     "atomic": 10,
     "symbol": "Ne",
     "weight": 20.1797,
-    "series": ["Noble"],
+    "series": [
+      "Noble"
+    ],
     "melt": 24.56,
     "boil": 27.07,
     "electroneg": 0,
@@ -211,8 +235,8 @@
       "universe": 0.13,
       "solar": 0.1,
       "meteor": null,
-      "crust": 3e-7,
-      "ocean": 1.2e-8,
+      "crust": 3e-07,
+      "ocean": 1.2e-08,
       "human": null
     },
     "hardness_mohs": null
@@ -221,7 +245,9 @@
     "atomic": 11,
     "symbol": "Na",
     "weight": 22.98976928,
-    "series": ["Alkali"],
+    "series": [
+      "Alkali"
+    ],
     "melt": 370.87,
     "boil": 1156,
     "electroneg": 0.93,
@@ -242,7 +268,9 @@
     "atomic": 12,
     "symbol": "Mg",
     "weight": 24.305,
-    "series": ["Alkaline"],
+    "series": [
+      "Alkaline"
+    ],
     "melt": 923,
     "boil": 1363,
     "electroneg": 1.31,
@@ -263,7 +291,9 @@
     "atomic": 13,
     "symbol": "Al",
     "weight": 26.9815384,
-    "series": ["Poor"],
+    "series": [
+      "Poor"
+    ],
     "melt": 933.47,
     "boil": 2792,
     "electroneg": 1.61,
@@ -275,8 +305,8 @@
       "solar": 0.006,
       "meteor": 0.91,
       "crust": 8.1,
-      "ocean": 5e-7,
-      "human": 0.00009
+      "ocean": 5e-07,
+      "human": 9e-05
     },
     "hardness_mohs": 2.75
   },
@@ -284,7 +314,9 @@
     "atomic": 14,
     "symbol": "Si",
     "weight": 28.085,
-    "series": ["Metalloid"],
+    "series": [
+      "Metalloid"
+    ],
     "melt": 1687,
     "boil": 3173,
     "electroneg": 1.9,
@@ -305,7 +337,9 @@
     "atomic": 15,
     "symbol": "P",
     "weight": 30.973762,
-    "series": ["Nonmetal"],
+    "series": [
+      "Nonmetal"
+    ],
     "melt": 317.3,
     "boil": 553.6,
     "electroneg": 2.19,
@@ -317,7 +351,7 @@
       "solar": 0.0007,
       "meteor": 0.11,
       "crust": 0.099,
-      "ocean": 0.000007,
+      "ocean": 7e-06,
       "human": 1.1
     },
     "hardness_mohs": null
@@ -326,7 +360,9 @@
     "atomic": 16,
     "symbol": "S",
     "weight": 32.06,
-    "series": ["Nonmetal"],
+    "series": [
+      "Nonmetal"
+    ],
     "melt": 388.36,
     "boil": 717.87,
     "electroneg": 2.58,
@@ -347,7 +383,9 @@
     "atomic": 17,
     "symbol": "Cl",
     "weight": 35.45,
-    "series": ["Halogen"],
+    "series": [
+      "Halogen"
+    ],
     "melt": 171.6,
     "boil": 239.11,
     "electroneg": 3.16,
@@ -368,7 +406,9 @@
     "atomic": 18,
     "symbol": "Ar",
     "weight": 39.948,
-    "series": ["Noble"],
+    "series": [
+      "Noble"
+    ],
     "melt": 83.8,
     "boil": 87.3,
     "electroneg": 0,
@@ -380,7 +420,7 @@
       "solar": 0.007,
       "meteor": null,
       "crust": 0.00015,
-      "ocean": 0.000045,
+      "ocean": 4.5e-05,
       "human": null
     },
     "hardness_mohs": null
@@ -389,7 +429,9 @@
     "atomic": 19,
     "symbol": "K",
     "weight": 39.0983,
-    "series": ["Alkali"],
+    "series": [
+      "Alkali"
+    ],
     "melt": 336.53,
     "boil": 1032,
     "electroneg": 0.82,
@@ -410,7 +452,9 @@
     "atomic": 20,
     "symbol": "Ca",
     "weight": 40.078,
-    "series": ["Alkaline"],
+    "series": [
+      "Alkaline"
+    ],
     "melt": 1115,
     "boil": 1757,
     "electroneg": 1,
@@ -422,7 +466,7 @@
       "solar": 0.007,
       "meteor": 1.1,
       "crust": 5,
-      "ocean": 0.00042,
+      "ocean": 0.04,
       "human": 1.4
     },
     "hardness_mohs": 1.75
@@ -431,7 +475,9 @@
     "atomic": 21,
     "symbol": "Sc",
     "weight": 44.955907,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 1814,
     "boil": 3103,
     "electroneg": 1.36,
@@ -439,8 +485,8 @@
     "discovered": 1879,
     "density_stp": 2985,
     "abundance": {
-      "universe": 0.000003,
-      "solar": 0.000004,
+      "universe": 3e-06,
+      "solar": 4e-06,
       "meteor": 0.00064,
       "crust": 0.0026,
       "ocean": 1.5e-10,
@@ -452,7 +498,9 @@
     "atomic": 22,
     "symbol": "Ti",
     "weight": 47.867,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 1941,
     "boil": 3560,
     "electroneg": 1.54,
@@ -464,7 +512,7 @@
       "solar": 0.0004,
       "meteor": 0.054,
       "crust": 0.66,
-      "ocean": 1e-7,
+      "ocean": 1e-07,
       "human": null
     },
     "hardness_mohs": 6
@@ -473,7 +521,9 @@
     "atomic": 23,
     "symbol": "V",
     "weight": 50.9415,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 2183,
     "boil": 3680,
     "electroneg": 1.63,
@@ -482,11 +532,11 @@
     "density_stp": 6110,
     "abundance": {
       "universe": 0.0001,
-      "solar": 0.00004,
+      "solar": 4e-05,
       "meteor": 0.0061,
       "crust": 0.019,
-      "ocean": 1.5e-7,
-      "human": 0.000003
+      "ocean": 1.5e-07,
+      "human": 3e-06
     },
     "hardness_mohs": 7
   },
@@ -494,7 +544,9 @@
     "atomic": 24,
     "symbol": "Cr",
     "weight": 51.9961,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 2180,
     "boil": 2944,
     "electroneg": 1.66,
@@ -506,8 +558,8 @@
       "solar": 0.002,
       "meteor": 0.3,
       "crust": 0.014,
-      "ocean": 6e-8,
-      "human": 0.000003
+      "ocean": 6e-08,
+      "human": 3e-06
     },
     "hardness_mohs": 8.5
   },
@@ -515,7 +567,9 @@
     "atomic": 25,
     "symbol": "Mn",
     "weight": 54.938043,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 1519,
     "boil": 2334,
     "electroneg": 1.55,
@@ -527,8 +581,8 @@
       "solar": 0.001,
       "meteor": 0.27,
       "crust": 0.11,
-      "ocean": 2e-7,
-      "human": 0.00002
+      "ocean": 2e-07,
+      "human": 2e-05
     },
     "hardness_mohs": 6
   },
@@ -536,7 +590,9 @@
     "atomic": 26,
     "symbol": "Fe",
     "weight": 55.845,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 1811,
     "boil": 3134,
     "electroneg": 1.83,
@@ -548,7 +604,7 @@
       "solar": 0.1,
       "meteor": 22,
       "crust": 6.3,
-      "ocean": 3e-7,
+      "ocean": 3e-07,
       "human": 0.006
     },
     "hardness_mohs": 4
@@ -557,7 +613,9 @@
     "atomic": 27,
     "symbol": "Co",
     "weight": 58.933194,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 1768,
     "boil": 3200,
     "electroneg": 1.88,
@@ -569,8 +627,8 @@
       "solar": 0.0004,
       "meteor": 0.059,
       "crust": 0.003,
-      "ocean": 8e-9,
-      "human": 0.000002
+      "ocean": 8e-09,
+      "human": 2e-06
     },
     "hardness_mohs": 5
   },
@@ -578,7 +636,9 @@
     "atomic": 28,
     "symbol": "Ni",
     "weight": 58.6934,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 1728,
     "boil": 3186,
     "electroneg": 1.91,
@@ -590,8 +650,8 @@
       "solar": 0.008,
       "meteor": 1.3,
       "crust": 0.0089,
-      "ocean": 2e-7,
-      "human": 0.00001
+      "ocean": 2e-07,
+      "human": 1e-05
     },
     "hardness_mohs": 4
   },
@@ -599,7 +659,9 @@
     "atomic": 29,
     "symbol": "Cu",
     "weight": 63.546,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 1357.77,
     "boil": 2835,
     "electroneg": 1.9,
@@ -607,11 +669,11 @@
     "discovered": "a",
     "density_stp": 8960,
     "abundance": {
-      "universe": 0.000006,
-      "solar": 0.00007,
+      "universe": 6e-06,
+      "solar": 7e-05,
       "meteor": 0.011,
       "crust": 0.0068,
-      "ocean": 3e-7,
+      "ocean": 3e-07,
       "human": 0.0001
     },
     "hardness_mohs": 3
@@ -620,19 +682,21 @@
     "atomic": 30,
     "symbol": "Zn",
     "weight": 65.38,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 692.68,
     "boil": 1180,
     "electroneg": 1.65,
     "radius_calculated": 142,
-    "discovered": "ca1500",
+    "discovered": "ca1100",
     "density_stp": 7140,
     "abundance": {
-      "universe": 0.00003,
+      "universe": 3e-05,
       "solar": 0.0002,
       "meteor": 0.018,
       "crust": 0.0078,
-      "ocean": 5e-7,
+      "ocean": 5e-07,
       "human": 0.0033
     },
     "hardness_mohs": 2.5
@@ -641,7 +705,9 @@
     "atomic": 31,
     "symbol": "Ga",
     "weight": 69.723,
-    "series": ["Poor"],
+    "series": [
+      "Poor"
+    ],
     "melt": 302.91,
     "boil": 2477,
     "electroneg": 1.81,
@@ -649,11 +715,11 @@
     "discovered": 1875,
     "density_stp": 5904,
     "abundance": {
-      "universe": 0.000001,
-      "solar": 0.000004,
+      "universe": 1e-06,
+      "solar": 4e-06,
       "meteor": 0.00076,
       "crust": 0.0019,
-      "ocean": 3e-9,
+      "ocean": 3e-09,
       "human": null
     },
     "hardness_mohs": 1.5
@@ -662,7 +728,9 @@
     "atomic": 32,
     "symbol": "Ge",
     "weight": 72.63,
-    "series": ["Metalloid"],
+    "series": [
+      "Metalloid"
+    ],
     "melt": 1211.4,
     "boil": 3093,
     "electroneg": 2.01,
@@ -670,11 +738,11 @@
     "discovered": 1886,
     "density_stp": 5323,
     "abundance": {
-      "universe": 0.00002,
-      "solar": 0.00002,
+      "universe": 2e-05,
+      "solar": 2e-05,
       "meteor": 0.0021,
       "crust": 0.00014,
-      "ocean": 6e-9,
+      "ocean": 6e-09,
       "human": null
     },
     "hardness_mohs": 6
@@ -683,7 +751,9 @@
     "atomic": 33,
     "symbol": "As",
     "weight": 74.921595,
-    "series": ["Metalloid"],
+    "series": [
+      "Metalloid"
+    ],
     "melt": 1090,
     "boil": 887,
     "electroneg": 2.18,
@@ -691,12 +761,12 @@
     "discovered": "ca1250",
     "density_stp": 5727,
     "abundance": {
-      "universe": 8e-7,
+      "universe": 8e-07,
       "solar": null,
       "meteor": 0.00018,
       "crust": 0.00021,
-      "ocean": 2.3e-7,
-      "human": 0.000005
+      "ocean": 2.3e-07,
+      "human": 5e-06
     },
     "hardness_mohs": 3.5
   },
@@ -704,7 +774,9 @@
     "atomic": 34,
     "symbol": "Se",
     "weight": 78.971,
-    "series": ["Nonmetal"],
+    "series": [
+      "Nonmetal"
+    ],
     "melt": 494,
     "boil": 958,
     "electroneg": 2.55,
@@ -712,12 +784,12 @@
     "discovered": 1817,
     "density_stp": 4819,
     "abundance": {
-      "universe": 0.000003,
+      "universe": 3e-06,
       "solar": null,
       "meteor": 0.0013,
-      "crust": 0.000005,
-      "ocean": 4.5e-8,
-      "human": 0.000005
+      "crust": 5e-06,
+      "ocean": 4.5e-08,
+      "human": 5e-06
     },
     "hardness_mohs": 2
   },
@@ -725,15 +797,17 @@
     "atomic": 35,
     "symbol": "Br",
     "weight": 79.904,
-    "series": ["Halogen"],
+    "series": [
+      "Halogen"
+    ],
     "melt": 265.8,
     "boil": 332,
     "electroneg": 2.96,
     "radius_calculated": 94,
-    "discovered": 1826,
+    "discovered": 1825,
     "density_stp": 3120,
     "abundance": {
-      "universe": 7e-7,
+      "universe": 7e-07,
       "solar": null,
       "meteor": 0.00012,
       "crust": 0.0003,
@@ -746,7 +820,9 @@
     "atomic": 36,
     "symbol": "Kr",
     "weight": 83.798,
-    "series": ["Noble"],
+    "series": [
+      "Noble"
+    ],
     "melt": 115.79,
     "boil": 119.93,
     "electroneg": 3,
@@ -754,11 +830,11 @@
     "discovered": 1898,
     "density_stp": 3.75,
     "abundance": {
-      "universe": 0.000004,
+      "universe": 4e-06,
       "solar": null,
       "meteor": null,
-      "crust": 1.5e-8,
-      "ocean": 2.1e-8,
+      "crust": 1.5e-08,
+      "ocean": 2.1e-08,
       "human": null
     },
     "hardness_mohs": null
@@ -767,7 +843,9 @@
     "atomic": 37,
     "symbol": "Rb",
     "weight": 85.4678,
-    "series": ["Alkali"],
+    "series": [
+      "Alkali"
+    ],
     "melt": 312.46,
     "boil": 961,
     "electroneg": 0.82,
@@ -775,11 +853,11 @@
     "discovered": 1861,
     "density_stp": 1532,
     "abundance": {
-      "universe": 0.000001,
-      "solar": 0.000003,
+      "universe": 1e-06,
+      "solar": 3e-06,
       "meteor": 0.00032,
       "crust": 0.006,
-      "ocean": 0.000012,
+      "ocean": 1.2e-05,
       "human": 0.00046
     },
     "hardness_mohs": 0.3
@@ -788,7 +866,9 @@
     "atomic": 38,
     "symbol": "Sr",
     "weight": 87.62,
-    "series": ["Alkaline"],
+    "series": [
+      "Alkaline"
+    ],
     "melt": 1050,
     "boil": 1655,
     "electroneg": 0.95,
@@ -796,8 +876,8 @@
     "discovered": 1790,
     "density_stp": 2630,
     "abundance": {
-      "universe": 0.000004,
-      "solar": 0.000005,
+      "universe": 4e-06,
+      "solar": 5e-06,
       "meteor": 0.00087,
       "crust": 0.036,
       "ocean": 0.00081,
@@ -809,7 +889,9 @@
     "atomic": 39,
     "symbol": "Y",
     "weight": 88.905838,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 1799,
     "boil": 3618,
     "electroneg": 1.22,
@@ -817,11 +899,11 @@
     "discovered": 1794,
     "density_stp": 4472,
     "abundance": {
-      "universe": 7e-7,
-      "solar": 0.000001,
+      "universe": 7e-07,
+      "solar": 1e-06,
       "meteor": 0.00019,
       "crust": 0.0029,
-      "ocean": 1.3e-9,
+      "ocean": 1.3e-09,
       "human": null
     },
     "hardness_mohs": null
@@ -830,7 +912,9 @@
     "atomic": 40,
     "symbol": "Zr",
     "weight": 91.224,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 2128,
     "boil": 4682,
     "electroneg": 1.33,
@@ -838,12 +922,12 @@
     "discovered": 1789,
     "density_stp": 6511,
     "abundance": {
-      "universe": 0.000005,
-      "solar": 0.000004,
+      "universe": 5e-06,
+      "solar": 4e-06,
       "meteor": 0.00066,
       "crust": 0.013,
-      "ocean": 2.6e-9,
-      "human": 0.000005
+      "ocean": 2.6e-09,
+      "human": 5e-06
     },
     "hardness_mohs": 5
   },
@@ -851,7 +935,9 @@
     "atomic": 41,
     "symbol": "Nb",
     "weight": 92.90637,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 2750,
     "boil": 5017,
     "electroneg": 1.6,
@@ -859,9 +945,9 @@
     "discovered": 1801,
     "density_stp": 8570,
     "abundance": {
-      "universe": 2e-7,
-      "solar": 4e-7,
-      "meteor": 0.000019,
+      "universe": 2e-07,
+      "solar": 4e-07,
+      "meteor": 1.9e-05,
       "crust": 0.0017,
       "ocean": 1e-10,
       "human": null
@@ -872,20 +958,22 @@
     "atomic": 42,
     "symbol": "Mo",
     "weight": 95.95,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 2896,
     "boil": 4912,
     "electroneg": 2.16,
     "radius_calculated": 190,
-    "discovered": 1781,
+    "discovered": 1778,
     "density_stp": 10280,
     "abundance": {
-      "universe": 5e-7,
-      "solar": 9e-7,
+      "universe": 5e-07,
+      "solar": 9e-07,
       "meteor": 0.00012,
       "crust": 0.00011,
-      "ocean": 0.000001,
-      "human": 0.00001
+      "ocean": 1e-06,
+      "human": 1e-05
     },
     "hardness_mohs": 5.5
   },
@@ -893,7 +981,9 @@
     "atomic": 43,
     "symbol": "Tc",
     "weight": 98,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 2430,
     "boil": 4538,
     "electroneg": 1.9,
@@ -901,12 +991,12 @@
     "discovered": 1937,
     "density_stp": 11500,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
-      "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "universe": "trace",
+      "solar": null,
+      "meteor": null,
+      "crust": "trace",
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -914,7 +1004,9 @@
     "atomic": 44,
     "symbol": "Ru",
     "weight": 101.07,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 2607,
     "boil": 4423,
     "electroneg": 2.2,
@@ -922,10 +1014,10 @@
     "discovered": 1844,
     "density_stp": 12370,
     "abundance": {
-      "universe": 4e-7,
-      "solar": 5e-7,
-      "meteor": 0.000081,
-      "crust": 9.9e-8,
+      "universe": 4e-07,
+      "solar": 5e-07,
+      "meteor": 8.1e-05,
+      "crust": 9.9e-08,
       "ocean": 7e-11,
       "human": null
     },
@@ -935,7 +1027,9 @@
     "atomic": 45,
     "symbol": "Rh",
     "weight": 102.90549,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 2237,
     "boil": 3968,
     "electroneg": 2.28,
@@ -943,10 +1037,10 @@
     "discovered": 1803,
     "density_stp": 12450,
     "abundance": {
-      "universe": 6e-8,
-      "solar": 2e-7,
-      "meteor": 0.000018,
-      "crust": 7e-8,
+      "universe": 6e-08,
+      "solar": 2e-07,
+      "meteor": 1.8e-05,
+      "crust": 7e-08,
       "ocean": null,
       "human": null
     },
@@ -956,18 +1050,20 @@
     "atomic": 46,
     "symbol": "Pd",
     "weight": 106.42,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 1828.05,
     "boil": 3236,
     "electroneg": 2.2,
     "radius_calculated": 169,
-    "discovered": 1803,
+    "discovered": 1802,
     "density_stp": 12023,
     "abundance": {
-      "universe": 2e-7,
-      "solar": 3e-7,
-      "meteor": 0.000066,
-      "crust": 6.3e-7,
+      "universe": 2e-07,
+      "solar": 3e-07,
+      "meteor": 6.6e-05,
+      "crust": 6.3e-07,
       "ocean": null,
       "human": null
     },
@@ -977,7 +1073,9 @@
     "atomic": 47,
     "symbol": "Ag",
     "weight": 107.8682,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 1234.93,
     "boil": 2435,
     "electroneg": 1.93,
@@ -985,11 +1083,11 @@
     "discovered": "a",
     "density_stp": 10490,
     "abundance": {
-      "universe": 6e-8,
-      "solar": 1e-7,
-      "meteor": 0.000014,
-      "crust": 0.0000079,
-      "ocean": 1e-8,
+      "universe": 6e-08,
+      "solar": 1e-07,
+      "meteor": 1.4e-05,
+      "crust": 7.9e-06,
+      "ocean": 1e-08,
       "human": null
     },
     "hardness_mohs": 2.5
@@ -998,7 +1096,9 @@
     "atomic": 48,
     "symbol": "Cd",
     "weight": 112.414,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 594.22,
     "boil": 1040,
     "electroneg": 1.69,
@@ -1006,12 +1106,12 @@
     "discovered": 1817,
     "density_stp": 8650,
     "abundance": {
-      "universe": 2e-7,
-      "solar": 6e-7,
-      "meteor": 0.000044,
-      "crust": 0.000015,
-      "ocean": 5e-9,
-      "human": 0.00007
+      "universe": 2e-07,
+      "solar": 6e-07,
+      "meteor": 4.4e-05,
+      "crust": 1.5e-05,
+      "ocean": 5e-09,
+      "human": 7e-05
     },
     "hardness_mohs": 2
   },
@@ -1019,7 +1119,9 @@
     "atomic": 49,
     "symbol": "In",
     "weight": 114.818,
-    "series": ["Poor"],
+    "series": [
+      "Poor"
+    ],
     "melt": 429.75,
     "boil": 2345,
     "electroneg": 1.78,
@@ -1027,10 +1129,10 @@
     "discovered": 1863,
     "density_stp": 7310,
     "abundance": {
-      "universe": 3e-8,
-      "solar": 4e-7,
-      "meteor": 0.0000044,
-      "crust": 0.000016,
+      "universe": 3e-08,
+      "solar": 4e-07,
+      "meteor": 4.4e-06,
+      "crust": 1.6e-05,
       "ocean": 1e-11,
       "human": null
     },
@@ -1040,7 +1142,9 @@
     "atomic": 50,
     "symbol": "Sn",
     "weight": 118.71,
-    "series": ["Poor"],
+    "series": [
+      "Poor"
+    ],
     "melt": 505.08,
     "boil": 2875,
     "electroneg": 1.96,
@@ -1048,12 +1152,12 @@
     "discovered": "a",
     "density_stp": 7310,
     "abundance": {
-      "universe": 4e-7,
-      "solar": 9e-7,
+      "universe": 4e-07,
+      "solar": 9e-07,
       "meteor": 0.00012,
       "crust": 0.00022,
-      "ocean": 1e-9,
-      "human": 0.00002
+      "ocean": 1e-09,
+      "human": 2e-05
     },
     "hardness_mohs": 1.5
   },
@@ -1061,7 +1165,9 @@
     "atomic": 51,
     "symbol": "Sb",
     "weight": 121.76,
-    "series": ["Metalloid"],
+    "series": [
+      "Metalloid"
+    ],
     "melt": 903.78,
     "boil": 1860,
     "electroneg": 2.05,
@@ -1069,11 +1175,11 @@
     "discovered": "a",
     "density_stp": 6697,
     "abundance": {
-      "universe": 4e-8,
-      "solar": 1e-7,
-      "meteor": 0.000012,
-      "crust": 0.00002,
-      "ocean": 2e-8,
+      "universe": 4e-08,
+      "solar": 1e-07,
+      "meteor": 1.2e-05,
+      "crust": 2e-05,
+      "ocean": 2e-08,
       "human": null
     },
     "hardness_mohs": 3
@@ -1082,18 +1188,20 @@
     "atomic": 52,
     "symbol": "Te",
     "weight": 127.6,
-    "series": ["Metalloid"],
+    "series": [
+      "Metalloid"
+    ],
     "melt": 722.66,
     "boil": 1261,
     "electroneg": 2.1,
     "radius_calculated": 123,
-    "discovered": 1783,
+    "discovered": 1782,
     "density_stp": 6240,
     "abundance": {
-      "universe": 9e-7,
+      "universe": 9e-07,
       "solar": null,
       "meteor": 0.00021,
-      "crust": 9.9e-8,
+      "crust": 9.9e-08,
       "ocean": null,
       "human": null
     },
@@ -1103,7 +1211,9 @@
     "atomic": 53,
     "symbol": "I",
     "weight": 126.90447,
-    "series": ["Halogen"],
+    "series": [
+      "Halogen"
+    ],
     "melt": 386.85,
     "boil": 457.4,
     "electroneg": 2.66,
@@ -1111,12 +1221,12 @@
     "discovered": 1811,
     "density_stp": 4940,
     "abundance": {
-      "universe": 1e-7,
+      "universe": 1e-07,
       "solar": null,
-      "meteor": 0.000025,
-      "crust": 0.000049,
-      "ocean": 0.000006,
-      "human": 0.00002
+      "meteor": 2.5e-05,
+      "crust": 4.9e-05,
+      "ocean": 6e-06,
+      "human": 2e-05
     },
     "hardness_mohs": null
   },
@@ -1124,7 +1234,9 @@
     "atomic": 54,
     "symbol": "Xe",
     "weight": 131.293,
-    "series": ["Noble"],
+    "series": [
+      "Noble"
+    ],
     "melt": 161.3,
     "boil": 165.1,
     "electroneg": 2.6,
@@ -1132,10 +1244,10 @@
     "discovered": 1898,
     "density_stp": 5.9,
     "abundance": {
-      "universe": 0.000001,
+      "universe": 1e-06,
       "solar": null,
       "meteor": null,
-      "crust": 2e-9,
+      "crust": 2e-09,
       "ocean": 5e-10,
       "human": null
     },
@@ -1145,7 +1257,9 @@
     "atomic": 55,
     "symbol": "Cs",
     "weight": 132.905452,
-    "series": ["Alkali"],
+    "series": [
+      "Alkali"
+    ],
     "melt": 301.59,
     "boil": 944,
     "electroneg": 0.79,
@@ -1153,12 +1267,12 @@
     "discovered": 1860,
     "density_stp": 1879,
     "abundance": {
-      "universe": 8e-8,
-      "solar": 8e-7,
-      "meteor": 0.000014,
+      "universe": 8e-08,
+      "solar": 8e-07,
+      "meteor": 1.4e-05,
       "crust": 0.00019,
-      "ocean": 5e-8,
-      "human": 0.000002
+      "ocean": 5e-08,
+      "human": 2e-06
     },
     "hardness_mohs": 0.2
   },
@@ -1166,20 +1280,22 @@
     "atomic": 56,
     "symbol": "Ba",
     "weight": 137.327,
-    "series": ["Alkaline"],
+    "series": [
+      "Alkaline"
+    ],
     "melt": 1000,
     "boil": 2143,
     "electroneg": 0.89,
     "radius_calculated": 253,
-    "discovered": 1808,
+    "discovered": 1774,
     "density_stp": 3510,
     "abundance": {
-      "universe": 0.000001,
-      "solar": 0.000001,
+      "universe": 1e-06,
+      "solar": 1e-06,
       "meteor": 0.00027,
       "crust": 0.034,
-      "ocean": 0.000003,
-      "human": 0.00003
+      "ocean": 3e-06,
+      "human": 3e-05
     },
     "hardness_mohs": 1.25
   },
@@ -1187,7 +1303,9 @@
     "atomic": 57,
     "symbol": "La",
     "weight": 138.90547,
-    "series": ["Lanthanoid"],
+    "series": [
+      "Lanthanoid"
+    ],
     "melt": 1193,
     "boil": 3737,
     "electroneg": 1.1,
@@ -1195,9 +1313,9 @@
     "discovered": 1839,
     "density_stp": 6146,
     "abundance": {
-      "universe": 2e-7,
-      "solar": 2e-7,
-      "meteor": 0.000028,
+      "universe": 2e-07,
+      "solar": 2e-07,
+      "meteor": 2.8e-05,
       "crust": 0.0034,
       "ocean": 3.4e-10,
       "human": null
@@ -1208,7 +1326,9 @@
     "atomic": 58,
     "symbol": "Ce",
     "weight": 140.116,
-    "series": ["Lanthanoid"],
+    "series": [
+      "Lanthanoid"
+    ],
     "melt": 1071,
     "boil": 3633,
     "electroneg": 1.12,
@@ -1216,9 +1336,9 @@
     "discovered": 1803,
     "density_stp": 6689,
     "abundance": {
-      "universe": 0.000001,
-      "solar": 4e-7,
-      "meteor": 0.000075,
+      "universe": 1e-06,
+      "solar": 4e-07,
+      "meteor": 7.5e-05,
       "crust": 0.006,
       "ocean": 1.2e-10,
       "human": null
@@ -1229,7 +1349,9 @@
     "atomic": 59,
     "symbol": "Pr",
     "weight": 140.90766,
-    "series": ["Lanthanoid"],
+    "series": [
+      "Lanthanoid"
+    ],
     "melt": 1204,
     "boil": 3563,
     "electroneg": 1.13,
@@ -1237,9 +1359,9 @@
     "discovered": 1885,
     "density_stp": 6640,
     "abundance": {
-      "universe": 2e-7,
-      "solar": 1e-7,
-      "meteor": 0.0000098,
+      "universe": 2e-07,
+      "solar": 1e-07,
+      "meteor": 9.8e-06,
       "crust": 0.00086,
       "ocean": 6e-11,
       "human": null
@@ -1250,7 +1372,9 @@
     "atomic": 60,
     "symbol": "Nd",
     "weight": 144.242,
-    "series": ["Lanthanoid"],
+    "series": [
+      "Lanthanoid"
+    ],
     "melt": 1294,
     "boil": 3373,
     "electroneg": 1.14,
@@ -1258,9 +1382,9 @@
     "discovered": 1885,
     "density_stp": 7010,
     "abundance": {
-      "universe": 0.000001,
-      "solar": 3e-7,
-      "meteor": 0.00005,
+      "universe": 1e-06,
+      "solar": 3e-07,
+      "meteor": 5e-05,
       "crust": 0.0033,
       "ocean": 2.8e-10,
       "human": null
@@ -1271,7 +1395,9 @@
     "atomic": 61,
     "symbol": "Pm",
     "weight": 145,
-    "series": ["Lanthanoid"],
+    "series": [
+      "Lanthanoid"
+    ],
     "melt": 1373,
     "boil": 3273,
     "electroneg": 0,
@@ -1279,12 +1405,12 @@
     "discovered": 1945,
     "density_stp": 7264,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
-      "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "universe": null,
+      "solar": null,
+      "meteor": null,
+      "crust": "trace",
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -1292,7 +1418,9 @@
     "atomic": 62,
     "symbol": "Sm",
     "weight": 150.36,
-    "series": ["Lanthanoid"],
+    "series": [
+      "Lanthanoid"
+    ],
     "melt": 1345,
     "boil": 2076,
     "electroneg": 1.17,
@@ -1300,9 +1428,9 @@
     "discovered": 1879,
     "density_stp": 7353,
     "abundance": {
-      "universe": 5e-7,
-      "solar": 1e-7,
-      "meteor": 0.000017,
+      "universe": 5e-07,
+      "solar": 1e-07,
+      "meteor": 1.7e-05,
       "crust": 0.0006,
       "ocean": 4.5e-11,
       "human": null
@@ -1313,17 +1441,19 @@
     "atomic": 63,
     "symbol": "Eu",
     "weight": 151.964,
-    "series": ["Lanthanoid"],
+    "series": [
+      "Lanthanoid"
+    ],
     "melt": 1095,
     "boil": 1800,
     "electroneg": 0,
     "radius_calculated": 231,
-    "discovered": 1901,
+    "discovered": 1896,
     "density_stp": 5244,
     "abundance": {
-      "universe": 5e-8,
-      "solar": 5e-8,
-      "meteor": 0.0000059,
+      "universe": 5e-08,
+      "solar": 5e-08,
+      "meteor": 5.9e-06,
       "crust": 0.00018,
       "ocean": 1.3e-11,
       "human": null
@@ -1334,7 +1464,9 @@
     "atomic": 64,
     "symbol": "Gd",
     "weight": 157.25,
-    "series": ["Lanthanoid"],
+    "series": [
+      "Lanthanoid"
+    ],
     "melt": 1586,
     "boil": 3523,
     "electroneg": 1.2,
@@ -1342,9 +1474,9 @@
     "discovered": 1880,
     "density_stp": 7901,
     "abundance": {
-      "universe": 2e-7,
-      "solar": 2e-7,
-      "meteor": 0.000023,
+      "universe": 2e-07,
+      "solar": 2e-07,
+      "meteor": 2.3e-05,
       "crust": 0.00052,
       "ocean": 7e-11,
       "human": null
@@ -1355,7 +1487,9 @@
     "atomic": 65,
     "symbol": "Tb",
     "weight": 158.925354,
-    "series": ["Lanthanoid"],
+    "series": [
+      "Lanthanoid"
+    ],
     "melt": 1629,
     "boil": 3503,
     "electroneg": 0,
@@ -1363,10 +1497,10 @@
     "discovered": 1843,
     "density_stp": 8219,
     "abundance": {
-      "universe": 5e-8,
-      "solar": 1e-8,
-      "meteor": 0.0000039,
-      "crust": 0.000093,
+      "universe": 5e-08,
+      "solar": 1e-08,
+      "meteor": 3.9e-06,
+      "crust": 9.3e-05,
       "ocean": 1.4e-11,
       "human": null
     },
@@ -1376,7 +1510,9 @@
     "atomic": 66,
     "symbol": "Dy",
     "weight": 162.5,
-    "series": ["Lanthanoid"],
+    "series": [
+      "Lanthanoid"
+    ],
     "melt": 1685,
     "boil": 2840,
     "electroneg": 1.22,
@@ -1384,9 +1520,9 @@
     "discovered": 1886,
     "density_stp": 8551,
     "abundance": {
-      "universe": 2e-7,
-      "solar": 2e-7,
-      "meteor": 0.000027,
+      "universe": 2e-07,
+      "solar": 2e-07,
+      "meteor": 2.7e-05,
       "crust": 0.00062,
       "ocean": 9.1e-11,
       "human": null
@@ -1397,7 +1533,9 @@
     "atomic": 67,
     "symbol": "Ho",
     "weight": 164.930329,
-    "series": ["Lanthanoid"],
+    "series": [
+      "Lanthanoid"
+    ],
     "melt": 1747,
     "boil": 2973,
     "electroneg": 1.23,
@@ -1405,9 +1543,9 @@
     "discovered": 1878,
     "density_stp": 8795,
     "abundance": {
-      "universe": 5e-8,
-      "solar": 0,
-      "meteor": 0.0000059,
+      "universe": 5e-08,
+      "solar": "trace",
+      "meteor": 5.9e-06,
       "crust": 0.00012,
       "ocean": 2.2e-11,
       "human": null
@@ -1418,17 +1556,19 @@
     "atomic": 68,
     "symbol": "Er",
     "weight": 167.259,
-    "series": ["Lanthanoid"],
+    "series": [
+      "Lanthanoid"
+    ],
     "melt": 1770,
     "boil": 3141,
     "electroneg": 1.24,
     "radius_calculated": 226,
-    "discovered": 1842,
+    "discovered": 1843,
     "density_stp": 9066,
     "abundance": {
-      "universe": 2e-7,
-      "solar": 1e-7,
-      "meteor": 0.000018,
+      "universe": 2e-07,
+      "solar": 1e-07,
+      "meteor": 1.8e-05,
       "crust": 0.0003,
       "ocean": 9e-11,
       "human": null
@@ -1439,7 +1579,9 @@
     "atomic": 69,
     "symbol": "Tm",
     "weight": 168.934219,
-    "series": ["Lanthanoid"],
+    "series": [
+      "Lanthanoid"
+    ],
     "melt": 1818,
     "boil": 2223,
     "electroneg": 1.25,
@@ -1447,10 +1589,10 @@
     "discovered": 1879,
     "density_stp": 9320,
     "abundance": {
-      "universe": 1e-8,
-      "solar": 2e-8,
-      "meteor": 0.0000029,
-      "crust": 0.000045,
+      "universe": 1e-08,
+      "solar": 2e-08,
+      "meteor": 2.9e-06,
+      "crust": 4.5e-05,
       "ocean": 2e-11,
       "human": null
     },
@@ -1460,7 +1602,9 @@
     "atomic": 70,
     "symbol": "Yb",
     "weight": 173.045,
-    "series": ["Lanthanoid"],
+    "series": [
+      "Lanthanoid"
+    ],
     "melt": 1092,
     "boil": 1469,
     "electroneg": 0,
@@ -1468,9 +1612,9 @@
     "discovered": 1878,
     "density_stp": 6570,
     "abundance": {
-      "universe": 2e-7,
-      "solar": 1e-7,
-      "meteor": 0.000018,
+      "universe": 2e-07,
+      "solar": 1e-07,
+      "meteor": 1.8e-05,
       "crust": 0.00028,
       "ocean": 8e-11,
       "human": null
@@ -1481,7 +1625,9 @@
     "atomic": 71,
     "symbol": "Lu",
     "weight": 174.9668,
-    "series": ["Lanthanoid"],
+    "series": [
+      "Lanthanoid"
+    ],
     "melt": 1936,
     "boil": 3675,
     "electroneg": 1.27,
@@ -1489,10 +1635,10 @@
     "discovered": 1907,
     "density_stp": 9841,
     "abundance": {
-      "universe": 1e-8,
-      "solar": 1e-7,
-      "meteor": 0.0000029,
-      "crust": 0.000056,
+      "universe": 1e-08,
+      "solar": 1e-07,
+      "meteor": 2.9e-06,
+      "crust": 5.6e-05,
       "ocean": 1.5e-11,
       "human": null
     },
@@ -1502,17 +1648,19 @@
     "atomic": 72,
     "symbol": "Hf",
     "weight": 178.486,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 2506,
     "boil": 4876,
     "electroneg": 1.3,
     "radius_calculated": 208,
-    "discovered": 1923,
+    "discovered": 1922,
     "density_stp": 13310,
     "abundance": {
-      "universe": 7e-8,
-      "solar": 1e-7,
-      "meteor": 0.000017,
+      "universe": 7e-08,
+      "solar": 1e-07,
+      "meteor": 1.7e-05,
       "crust": 0.00033,
       "ocean": 8e-10,
       "human": null
@@ -1523,7 +1671,9 @@
     "atomic": 73,
     "symbol": "Ta",
     "weight": 180.94788,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 3290,
     "boil": 5731,
     "electroneg": 1.5,
@@ -1531,9 +1681,9 @@
     "discovered": 1802,
     "density_stp": 16650,
     "abundance": {
-      "universe": 8e-9,
+      "universe": 8e-09,
       "solar": null,
-      "meteor": 0.000002,
+      "meteor": 2e-06,
       "crust": 0.00017,
       "ocean": 2e-10,
       "human": null
@@ -1544,19 +1694,21 @@
     "atomic": 74,
     "symbol": "W",
     "weight": 183.84,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 3695,
     "boil": 5828,
     "electroneg": 2.36,
     "radius_calculated": 193,
-    "discovered": 1783,
+    "discovered": 1781,
     "density_stp": 19250,
     "abundance": {
-      "universe": 5e-8,
-      "solar": 4e-7,
-      "meteor": 0.000012,
+      "universe": 5e-08,
+      "solar": 4e-07,
+      "meteor": 1.2e-05,
       "crust": 0.00011,
-      "ocean": 1.2e-8,
+      "ocean": 1.2e-08,
       "human": null
     },
     "hardness_mohs": 7.5
@@ -1565,7 +1717,9 @@
     "atomic": 75,
     "symbol": "Re",
     "weight": 186.207,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 3459,
     "boil": 5869,
     "electroneg": 1.9,
@@ -1573,10 +1727,10 @@
     "discovered": 1925,
     "density_stp": 21020,
     "abundance": {
-      "universe": 2e-8,
-      "solar": 1e-8,
-      "meteor": 0.0000049,
-      "crust": 2.6e-7,
+      "universe": 2e-08,
+      "solar": 1e-08,
+      "meteor": 4.9e-06,
+      "crust": 2.6e-07,
       "ocean": 1e-10,
       "human": null
     },
@@ -1586,7 +1740,9 @@
     "atomic": 76,
     "symbol": "Os",
     "weight": 190.23,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 3306,
     "boil": 5285,
     "electroneg": 2.2,
@@ -1594,10 +1750,10 @@
     "discovered": 1803,
     "density_stp": 22590,
     "abundance": {
-      "universe": 3e-7,
-      "solar": 2e-7,
-      "meteor": 0.000066,
-      "crust": 1.8e-7,
+      "universe": 3e-07,
+      "solar": 2e-07,
+      "meteor": 6.6e-05,
+      "crust": 1.8e-07,
       "ocean": null,
       "human": null
     },
@@ -1607,7 +1763,9 @@
     "atomic": 77,
     "symbol": "Ir",
     "weight": 192.217,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 2739,
     "boil": 4701,
     "electroneg": 2.2,
@@ -1615,10 +1773,10 @@
     "discovered": 1803,
     "density_stp": 22560,
     "abundance": {
-      "universe": 2e-7,
-      "solar": 2e-7,
-      "meteor": 0.000054,
-      "crust": 4e-8,
+      "universe": 2e-07,
+      "solar": 2e-07,
+      "meteor": 5.4e-05,
+      "crust": 4e-08,
       "ocean": null,
       "human": null
     },
@@ -1628,18 +1786,20 @@
     "atomic": 78,
     "symbol": "Pt",
     "weight": 195.084,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 2041.4,
     "boil": 4098,
     "electroneg": 2.28,
     "radius_calculated": 177,
-    "discovered": 1735,
+    "discovered": 1557,
     "density_stp": 21450,
     "abundance": {
-      "universe": 5e-7,
-      "solar": 9e-7,
-      "meteor": 0.000098,
-      "crust": 0.0000037,
+      "universe": 5e-07,
+      "solar": 9e-07,
+      "meteor": 9.8e-05,
+      "crust": 3.7e-06,
       "ocean": null,
       "human": null
     },
@@ -1649,7 +1809,9 @@
     "atomic": 79,
     "symbol": "Au",
     "weight": 196.96657,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 1337.33,
     "boil": 3129,
     "electroneg": 2.54,
@@ -1657,12 +1819,12 @@
     "discovered": "a",
     "density_stp": 19300,
     "abundance": {
-      "universe": 6e-8,
-      "solar": 1e-7,
-      "meteor": 0.000017,
-      "crust": 3.1e-7,
-      "ocean": 5e-9,
-      "human": 0.00001
+      "universe": 6e-08,
+      "solar": 1e-07,
+      "meteor": 1.7e-05,
+      "crust": 3.1e-07,
+      "ocean": 5e-09,
+      "human": 1e-05
     },
     "hardness_mohs": 2.5
   },
@@ -1670,7 +1832,9 @@
     "atomic": 80,
     "symbol": "Hg",
     "weight": 200.59,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": 234.32,
     "boil": 629.88,
     "electroneg": 2,
@@ -1678,11 +1842,11 @@
     "discovered": "a",
     "density_stp": 13534,
     "abundance": {
-      "universe": 1e-7,
-      "solar": 0.000002,
-      "meteor": 0.000025,
-      "crust": 0.0000067,
-      "ocean": 5e-9,
+      "universe": 1e-07,
+      "solar": 2e-06,
+      "meteor": 2.5e-05,
+      "crust": 6.7e-06,
+      "ocean": 5e-09,
       "human": null
     },
     "hardness_mohs": null
@@ -1691,7 +1855,9 @@
     "atomic": 81,
     "symbol": "Tl",
     "weight": 204.38,
-    "series": ["Poor"],
+    "series": [
+      "Poor"
+    ],
     "melt": 577,
     "boil": 1746,
     "electroneg": 1.62,
@@ -1699,10 +1865,10 @@
     "discovered": 1861,
     "density_stp": 11850,
     "abundance": {
-      "universe": 5e-8,
-      "solar": 1e-7,
-      "meteor": 0.0000078,
-      "crust": 0.000053,
+      "universe": 5e-08,
+      "solar": 1e-07,
+      "meteor": 7.8e-06,
+      "crust": 5.3e-05,
       "ocean": 1e-10,
       "human": null
     },
@@ -1712,7 +1878,9 @@
     "atomic": 82,
     "symbol": "Pb",
     "weight": 207.2,
-    "series": ["Poor"],
+    "series": [
+      "Poor"
+    ],
     "melt": 600.61,
     "boil": 2022,
     "electroneg": 2.33,
@@ -1720,11 +1888,11 @@
     "discovered": "a",
     "density_stp": 11340,
     "abundance": {
-      "universe": 0.000001,
-      "solar": 0.000001,
+      "universe": 1e-06,
+      "solar": 1e-06,
       "meteor": 0.00014,
       "crust": 0.00099,
-      "ocean": 3e-9,
+      "ocean": 3e-09,
       "human": 0.00017
     },
     "hardness_mohs": 1.5
@@ -1733,7 +1901,9 @@
     "atomic": 83,
     "symbol": "Bi",
     "weight": 208.9804,
-    "series": ["Poor"],
+    "series": [
+      "Poor"
+    ],
     "melt": 544.4,
     "boil": 1837,
     "electroneg": 2.02,
@@ -1741,11 +1911,11 @@
     "discovered": "ca1400",
     "density_stp": 9780,
     "abundance": {
-      "universe": 7e-8,
-      "solar": 0.000001,
-      "meteor": 0.0000069,
-      "crust": 0.0000025,
-      "ocean": 2e-9,
+      "universe": 7e-08,
+      "solar": 1e-06,
+      "meteor": 6.9e-06,
+      "crust": 2.5e-06,
+      "ocean": 2e-09,
       "human": null
     },
     "hardness_mohs": 2.25
@@ -1754,7 +1924,9 @@
     "atomic": 84,
     "symbol": "Po",
     "weight": 209,
-    "series": ["Poor"],
+    "series": [
+      "Poor"
+    ],
     "melt": 528,
     "boil": 1235,
     "electroneg": 2,
@@ -1762,12 +1934,12 @@
     "discovered": 1898,
     "density_stp": 9196,
     "abundance": {
-      "universe": 0,
+      "universe": null,
       "solar": null,
       "meteor": null,
-      "crust": null,
+      "crust": "trace",
       "ocean": 2e-18,
-      "human": 0
+      "human": "trace"
     },
     "hardness_mohs": null
   },
@@ -1775,7 +1947,9 @@
     "atomic": 85,
     "symbol": "At",
     "weight": 210,
-    "series": ["Metalloid"],
+    "series": [
+      "Metalloid"
+    ],
     "melt": 575,
     "boil": 623,
     "electroneg": 2.2,
@@ -1783,12 +1957,12 @@
     "discovered": 1940,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
+      "universe": null,
       "solar": null,
-      "meteor": 0,
-      "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "meteor": null,
+      "crust": "trace",
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -1796,18 +1970,20 @@
     "atomic": 86,
     "symbol": "Rn",
     "weight": 222,
-    "series": ["Noble"],
+    "series": [
+      "Noble"
+    ],
     "melt": 202,
     "boil": 211.3,
     "electroneg": 0,
     "radius_calculated": 120,
-    "discovered": 1900,
+    "discovered": 1899,
     "density_stp": 9.73,
     "abundance": {
-      "universe": 0,
+      "universe": null,
       "solar": null,
       "meteor": null,
-      "crust": null,
+      "crust": "trace",
       "ocean": 6e-20,
       "human": null
     },
@@ -1817,7 +1993,9 @@
     "atomic": 87,
     "symbol": "Fr",
     "weight": 223,
-    "series": ["Alkali"],
+    "series": [
+      "Alkali"
+    ],
     "melt": 294,
     "boil": 923,
     "electroneg": 0.7,
@@ -1825,12 +2003,12 @@
     "discovered": 1939,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
+      "universe": null,
       "solar": null,
       "meteor": null,
-      "crust": null,
+      "crust": "trace",
       "ocean": null,
-      "human": 0
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -1838,7 +2016,9 @@
     "atomic": 88,
     "symbol": "Ra",
     "weight": 226,
-    "series": ["Alkaline"],
+    "series": [
+      "Alkaline"
+    ],
     "melt": 973,
     "boil": 2010,
     "electroneg": 0.9,
@@ -1846,7 +2026,7 @@
     "discovered": 1898,
     "density_stp": 5000,
     "abundance": {
-      "universe": 0,
+      "universe": null,
       "solar": null,
       "meteor": null,
       "crust": 9.9e-12,
@@ -1859,7 +2039,9 @@
     "atomic": 89,
     "symbol": "Ac",
     "weight": 227,
-    "series": ["Actinoid"],
+    "series": [
+      "Actinoid"
+    ],
     "melt": 1323,
     "boil": 3473,
     "electroneg": 1.1,
@@ -1867,12 +2049,12 @@
     "discovered": 1899,
     "density_stp": 10070,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
+      "universe": null,
+      "solar": null,
       "meteor": null,
-      "crust": null,
-      "ocean": null,
-      "human": 0
+      "crust": "trace",
+      "ocean": "trace",
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -1880,20 +2062,22 @@
     "atomic": 90,
     "symbol": "Th",
     "weight": 232.0377,
-    "series": ["Actinoid"],
+    "series": [
+      "Actinoid"
+    ],
     "melt": 2023,
     "boil": 5093,
     "electroneg": 1.3,
     "radius_calculated": null,
-    "discovered": 1829,
+    "discovered": 1828,
     "density_stp": 11724,
     "abundance": {
-      "universe": 4e-8,
-      "solar": 3e-8,
-      "meteor": 0.0000039,
+      "universe": 4e-08,
+      "solar": 3e-08,
+      "meteor": 3.9e-06,
       "crust": 0.0006,
       "ocean": 4e-12,
-      "human": 0
+      "human": "trace"
     },
     "hardness_mohs": 3
   },
@@ -1901,7 +2085,9 @@
     "atomic": 91,
     "symbol": "Pa",
     "weight": 231.03588,
-    "series": ["Actinoid"],
+    "series": [
+      "Actinoid"
+    ],
     "melt": 1845,
     "boil": 4273,
     "electroneg": 1.5,
@@ -1909,12 +2095,12 @@
     "discovered": 1913,
     "density_stp": 15370,
     "abundance": {
-      "universe": 0,
+      "universe": null,
       "solar": null,
       "meteor": null,
       "crust": 9.9e-13,
       "ocean": 2e-23,
-      "human": 0
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -1922,7 +2108,9 @@
     "atomic": 92,
     "symbol": "U",
     "weight": 238.02891,
-    "series": ["Actinoid"],
+    "series": [
+      "Actinoid"
+    ],
     "melt": 1408,
     "boil": 4200,
     "electroneg": 1.38,
@@ -1930,12 +2118,12 @@
     "discovered": 1789,
     "density_stp": 19050,
     "abundance": {
-      "universe": 2e-8,
-      "solar": 1e-7,
-      "meteor": 9.8e-7,
+      "universe": 2e-08,
+      "solar": 1e-07,
+      "meteor": 9.8e-07,
       "crust": 0.00018,
-      "ocean": 3.3e-7,
-      "human": 1e-7
+      "ocean": 3.3e-07,
+      "human": 1e-07
     },
     "hardness_mohs": 6
   },
@@ -1943,7 +2131,9 @@
     "atomic": 93,
     "symbol": "Np",
     "weight": 237,
-    "series": ["Actinoid"],
+    "series": [
+      "Actinoid"
+    ],
     "melt": 917,
     "boil": 4273,
     "electroneg": 1.36,
@@ -1951,12 +2141,12 @@
     "discovered": 1940,
     "density_stp": 20450,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
-      "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "universe": null,
+      "solar": null,
+      "meteor": null,
+      "crust": "trace",
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -1964,7 +2154,9 @@
     "atomic": 94,
     "symbol": "Pu",
     "weight": 244,
-    "series": ["Actinoid"],
+    "series": [
+      "Actinoid"
+    ],
     "melt": 913,
     "boil": 3503,
     "electroneg": 1.28,
@@ -1972,12 +2164,12 @@
     "discovered": 1940,
     "density_stp": 19816,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
-      "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "universe": "trace",
+      "solar": null,
+      "meteor": null,
+      "crust": "trace",
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -1985,7 +2177,9 @@
     "atomic": 95,
     "symbol": "Am",
     "weight": 243,
-    "series": ["Actinoid"],
+    "series": [
+      "Actinoid"
+    ],
     "melt": 1449,
     "boil": 2284,
     "electroneg": 1.3,
@@ -1993,12 +2187,12 @@
     "discovered": 1944,
     "density_stp": 13670,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2006,7 +2200,9 @@
     "atomic": 96,
     "symbol": "Cm",
     "weight": 247,
-    "series": ["Actinoid"],
+    "series": [
+      "Actinoid"
+    ],
     "melt": 1618,
     "boil": 3383,
     "electroneg": 1.3,
@@ -2014,12 +2210,12 @@
     "discovered": 1944,
     "density_stp": 13510,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2027,7 +2223,9 @@
     "atomic": 97,
     "symbol": "Bk",
     "weight": 247,
-    "series": ["Actinoid"],
+    "series": [
+      "Actinoid"
+    ],
     "melt": 1323,
     "boil": null,
     "electroneg": 1.3,
@@ -2035,12 +2233,12 @@
     "discovered": 1949,
     "density_stp": 14780,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2048,7 +2246,9 @@
     "atomic": 98,
     "symbol": "Cf",
     "weight": 251,
-    "series": ["Actinoid"],
+    "series": [
+      "Actinoid"
+    ],
     "melt": 1173,
     "boil": null,
     "electroneg": 1.3,
@@ -2056,12 +2256,12 @@
     "discovered": 1950,
     "density_stp": 15100,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2069,7 +2269,9 @@
     "atomic": 99,
     "symbol": "Es",
     "weight": 252,
-    "series": ["Actinoid"],
+    "series": [
+      "Actinoid"
+    ],
     "melt": 1133,
     "boil": null,
     "electroneg": 1.3,
@@ -2077,12 +2279,12 @@
     "discovered": 1952,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2090,7 +2292,9 @@
     "atomic": 100,
     "symbol": "Fm",
     "weight": 257,
-    "series": ["Actinoid"],
+    "series": [
+      "Actinoid"
+    ],
     "melt": 1800,
     "boil": null,
     "electroneg": 1.3,
@@ -2098,12 +2302,12 @@
     "discovered": 1952,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2111,7 +2315,9 @@
     "atomic": 101,
     "symbol": "Md",
     "weight": 258,
-    "series": ["Actinoid"],
+    "series": [
+      "Actinoid"
+    ],
     "melt": 1100,
     "boil": null,
     "electroneg": 1.3,
@@ -2119,12 +2325,12 @@
     "discovered": 1955,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2132,20 +2338,22 @@
     "atomic": 102,
     "symbol": "No",
     "weight": 259,
-    "series": ["Actinoid"],
+    "series": [
+      "Actinoid"
+    ],
     "melt": 1100,
     "boil": null,
     "electroneg": 1.3,
     "radius_calculated": null,
-    "discovered": 1958,
+    "discovered": 1965,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2153,7 +2361,9 @@
     "atomic": 103,
     "symbol": "Lr",
     "weight": 266,
-    "series": ["Actinoid"],
+    "series": [
+      "Actinoid"
+    ],
     "melt": 1900,
     "boil": null,
     "electroneg": 0,
@@ -2161,12 +2371,12 @@
     "discovered": 1961,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2174,7 +2384,9 @@
     "atomic": 104,
     "symbol": "Rf",
     "weight": 267,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": null,
     "boil": null,
     "electroneg": 0,
@@ -2182,12 +2394,12 @@
     "discovered": 1964,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2195,20 +2407,22 @@
     "atomic": 105,
     "symbol": "Db",
     "weight": 268,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": null,
     "boil": null,
     "electroneg": 0,
     "radius_calculated": null,
-    "discovered": 1967,
+    "discovered": 1970,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2216,7 +2430,9 @@
     "atomic": 106,
     "symbol": "Sg",
     "weight": 269,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": null,
     "boil": null,
     "electroneg": 0,
@@ -2224,12 +2440,12 @@
     "discovered": 1974,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2237,7 +2453,9 @@
     "atomic": 107,
     "symbol": "Bh",
     "weight": 270,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": null,
     "boil": null,
     "electroneg": 0,
@@ -2245,12 +2463,12 @@
     "discovered": 1981,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2258,7 +2476,9 @@
     "atomic": 108,
     "symbol": "Hs",
     "weight": 270,
-    "series": ["Transition"],
+    "series": [
+      "Transition"
+    ],
     "melt": null,
     "boil": null,
     "electroneg": 0,
@@ -2266,12 +2486,12 @@
     "discovered": 1984,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2279,7 +2499,9 @@
     "atomic": 109,
     "symbol": "Mt",
     "weight": 278,
-    "series":[ "Unknown"],
+    "series": [
+      "Unknown"
+    ],
     "melt": null,
     "boil": null,
     "electroneg": 0,
@@ -2287,12 +2509,12 @@
     "discovered": 1982,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2300,7 +2522,9 @@
     "atomic": 110,
     "symbol": "Ds",
     "weight": 281,
-    "series":[ "Unknown"],
+    "series": [
+      "Unknown"
+    ],
     "melt": null,
     "boil": null,
     "electroneg": 0,
@@ -2308,12 +2532,12 @@
     "discovered": 1994,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2321,7 +2545,9 @@
     "atomic": 111,
     "symbol": "Rg",
     "weight": 282,
-    "series":[ "Unknown"],
+    "series": [
+      "Unknown"
+    ],
     "melt": null,
     "boil": null,
     "electroneg": 0,
@@ -2329,12 +2555,12 @@
     "discovered": 1994,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2342,7 +2568,9 @@
     "atomic": 112,
     "symbol": "Cn",
     "weight": 285,
-    "series":[ "Unknown"],
+    "series": [
+      "Unknown"
+    ],
     "melt": null,
     "boil": null,
     "electroneg": 0,
@@ -2350,12 +2578,12 @@
     "discovered": 1996,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2363,20 +2591,22 @@
     "atomic": 113,
     "symbol": "Nh",
     "weight": 286,
-    "series":[ "Unknown"],
+    "series": [
+      "Unknown"
+    ],
     "melt": null,
     "boil": null,
     "electroneg": 0,
     "radius_calculated": null,
-    "discovered": 2004,
+    "discovered": 2003,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2384,20 +2614,22 @@
     "atomic": 114,
     "symbol": "Fl",
     "weight": 289,
-    "series":[ "Unknown"],
+    "series": [
+      "Unknown"
+    ],
     "melt": null,
     "boil": null,
     "electroneg": 0,
     "radius_calculated": null,
-    "discovered": 1998,
+    "discovered": 1999,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2405,20 +2637,22 @@
     "atomic": 115,
     "symbol": "Mc",
     "weight": 290,
-    "series":[ "Unknown"],
+    "series": [
+      "Unknown"
+    ],
     "melt": null,
     "boil": null,
     "electroneg": 0,
     "radius_calculated": null,
-    "discovered": 2004,
+    "discovered": 2003,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2426,7 +2660,9 @@
     "atomic": 116,
     "symbol": "Lv",
     "weight": 293,
-    "series":[ "Unknown"],
+    "series": [
+      "Unknown"
+    ],
     "melt": null,
     "boil": null,
     "electroneg": 0,
@@ -2434,12 +2670,12 @@
     "discovered": 2000,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2447,7 +2683,9 @@
     "atomic": 117,
     "symbol": "Ts",
     "weight": 294,
-    "series":[ "Unknown"],
+    "series": [
+      "Unknown"
+    ],
     "melt": null,
     "boil": null,
     "electroneg": 0,
@@ -2455,12 +2693,12 @@
     "discovered": 2010,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   },
@@ -2468,20 +2706,22 @@
     "atomic": 118,
     "symbol": "Og",
     "weight": 294,
-    "series":[ "Unknown"],
+    "series": [
+      "Unknown"
+    ],
     "melt": null,
     "boil": null,
     "electroneg": 0,
     "radius_calculated": null,
-    "discovered": 2006,
+    "discovered": 2002,
     "density_stp": null,
     "abundance": {
-      "universe": 0,
-      "solar": 0,
-      "meteor": 0,
+      "universe": null,
+      "solar": null,
+      "meteor": null,
       "crust": 0,
-      "ocean": 0,
-      "human": 0
+      "ocean": null,
+      "human": null
     },
     "hardness_mohs": null
   }
