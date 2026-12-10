@@ -1,14 +1,974 @@
 [
-	{
-		"atttribute": {
-			"et": "Sulamistemperatuur",
-			"en": "Whatever",
-			"lv": "Whatever, but in Latvian"
-		},
-		"definition": {
-			"et": "Mingi keeruline asi",
-			"en": "The definition of Whatever",
-			"lv": "The definition of Whatever, but in Latvian"
-		}
-	}
+  {
+    "attribute": {
+      "et": "Hape",
+      "en": "Acid",
+      "lv": "Skābe"
+    },
+    "definition": {
+      "et": "Aine, mis võib loovutada teisele ainele vesinikiooni ehk prootoni. Vees suurendavad happed hüdrooniumioonide (H₃O⁺) kontsentratsiooni.",
+      "en": "A substance that can donate a hydrogen ion (a proton) to another substance. In water, acids increase the concentration of hydronium ions (H₃O⁺).",
+      "lv": "Viela, kas spēj atdot citai vielai ūdeņraža jonu jeb protonu. Ūdenī skābes palielina hidroksonija jonu (H₃O⁺) koncentrāciju."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Alkohol",
+      "en": "Alcohol",
+      "lv": "Spirts"
+    },
+    "definition": {
+      "et": "Orgaaniline ühend, milles üks või mitu hüdroksüülrühma (–OH) on seotud küllastunud süsinikuaatomitega. Alkohole võib käsitada vee (H₂O) orgaaniliste derivaatidena: üks vee molekuli vesinikuaatom on asendatud alküülrühmaga. Näiteks etanoolis ehk etüülalkoholis on selleks etüülrühm –CH₂CH₃.",
+      "en": "Any of a class of organic compounds characterised by one or more hydroxy (–OH) groups attached to saturated carbon atoms. Alcohols may be considered as organic derivatives of water (H₂O) in which one of the hydrogen atoms has been replaced by an alkyl group. For example, in ethanol (or ethyl alcohol) the alkyl group is the ethyl group, -CH₂CH₃.",
+      "lv": "Organisks savienojums, kurā viena vai vairākas hidroksilgrupas (–OH) ir saistītas ar piesātinātiem oglekļa atomiem. Spirtus var uzskatīt par organiskiem ūdens (H₂O) atvasinājumiem, kuros viens ūdeņraža atoms aizstāts ar alkilgrupu. Piemēram, etanolā jeb etilspirtā tā ir etilgrupa –CH₂CH₃."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Alkeemia",
+      "en": "Alchemy",
+      "lv": "Alķīmija"
+    },
+    "definition": {
+      "et": "Iidne loodusfilosoofia haru ning filosoofiline ja teaduseelne traditsioon, mida viljeldi Hiinas, Indias, islamimaailmas ja Euroopas. Nimetus pärineb araabia sõnast al-kīmīā. Euroopas andis alkeemia järk-järgult teed tänapäevasele keemiale, mille keskmes on täpsed mõõtmised ja katsed.",
+      "en": "An ancient branch of natural philosophy, a philosophical and prescientific tradition that was historically practised in China, India, the Muslim world, and Europe. Its name comes from the Arabic word al-kīmīā. European alchemy gradually gave way to modern chemistry, with its emphasis on rigorous quantitative experimentation.",
+      "lv": "Sena dabas filozofijas nozare un pirmszinātniska tradīcija, ko praktizēja Ķīnā, Indijā, islāma pasaulē un Eiropā. Nosaukums cēlies no arābu vārda al-kīmīā. Eiropā alķīmiju pakāpeniski nomainīja mūsdienu ķīmija, kurā galvenā nozīme ir rūpīgiem eksperimentiem un precīziem mērījumiem."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Sulam",
+      "en": "Alloy",
+      "lv": "Sakausējums"
+    },
+    "definition": {
+      "et": "Kahest või enamast elemendist koosnev metalliline aine, mida saadakse tavaliselt koostisainete sulatamise ja segamise teel.",
+      "en": "A metallic substance composed of two or more elements, usually produced by melting and mixing the ingredients.",
+      "lv": "Metāliska viela, kas sastāv no diviem vai vairākiem elementiem un ko parasti iegūst, sastāvdaļas izkausējot un sajaucot."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Amalgaam",
+      "en": "Amalgam",
+      "lv": "Amalgama"
+    },
+    "definition": {
+      "et": "Elavhõbeda sulam ühe või mitme muu metalliga. Selliseid sulameid tuntakse juba ammusest ajast: neid mainis Plinius Vanem 1. sajandil m.a.j.",
+      "en": "An alloy of mercury and one or more other metals. Such alloys have been known since early times and were mentioned by Pliny the Elder in the 1st century CE.",
+      "lv": "Dzīvsudraba sakausējums ar vienu vai vairākiem citiem metāliem. Šādi sakausējumi pazīstami jau kopš senatnes; mūsu ēras 1. gadsimtā tos minējis Plīnijs Vecākais."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Kuningvesi",
+      "en": "Aqua regia",
+      "lv": "Karaļūdens"
+    },
+    "definition": {
+      "et": "Kontsentreeritud lämmastikhappe ja soolhappe segu, milles on tavaliselt üks mahuosa lämmastikhapet ja kolm mahuosa soolhapet. Alkeemikud nimetasid selle kuningveeks, sest see suudab lahustada kulda. Kuningvesi on punane või kollakas vedelik. See on äärmiselt söövitav ja võib põhjustada nahapõletusi.",
+      "en": "Mixture of concentrated nitric and hydrochloric acids, usually one part of the former to three parts of the latter by volume. This mixture was given its name (literally, “royal water”) by the alchemists because of its ability to dissolve gold. It is a red or yellowish liquid. It is extremely corrosive and can cause skin burns.",
+      "lv": "Koncentrētas slāpekļskābes un sālsskābes maisījums, parasti attiecībā viena tilpuma daļa slāpekļskābes pret trim tilpuma daļām sālsskābes. Alķīmiķi to nosauca par karaļūdeni, jo tas spēj šķīdināt zeltu. Tas ir sarkans vai dzeltenīgs šķidrums, kas ir ļoti kodīgs un var izraisīt ādas apdegumus."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Aatom",
+      "en": "Atom",
+      "lv": "Atoms"
+    },
+    "definition": {
+      "et": "Väikseim osake, mis säilitab keemilise elemendi olemuse. Aatomil on positiivse laenguga tuum, mis sisaldab prootoneid ja enamasti ka neutroneid. Tuuma ümbritsevad negatiivse laenguga elektronid. Kõige levinuma vesinikuisotoobi tuumas on ainult üks prooton ja neutroneid pole.",
+      "en": "The smallest particle that retains the identity of a chemical element. An atom has a positively charged nucleus containing protons and usually neutrons, surrounded by negatively charged electrons. The most common hydrogen isotope has a nucleus containing just one proton and no neutrons.",
+      "lv": "Mazākā daļiņa, kas saglabā ķīmiskā elementa identitāti. Atomam ir pozitīvi lādēts kodols, kurā ir protoni un parasti arī neitroni. Kodolu ieskauj negatīvi lādēti elektroni. Visizplatītākā ūdeņraža izotopa kodolā ir tikai viens protons un nav neviena neitrona."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Aatomkell",
+      "en": "Atomic clock",
+      "lv": "Atompulkstenis"
+    },
+    "definition": {
+      "et": "Kell, mis kasutab aja ülitäpseks mõõtmiseks aatomite, enamasti tseesiumi või rubiidiumi, kindlaid resonantssagedusi. Tavalistes tseesiumi- ja rubiidiumikellades juhitakse elektroonilise ostsillaatori tööd mikrolainekiirguse abil. Kiirgus põhjustab tseesiumi- või rubiidiumiaatomites kvantsiirde ehk energiamuutuse ainult siis, kui selle sagedus on väga täpselt õige. Kell jälgib neid kvantsiirdeid ning reguleerib tagasisideahela abil kiirguse sagedust. Seejärel loetakse võnkeid, samamoodi nagu teistes kellades loetakse muid korrapäraselt korduvaid sündmusi.",
+      "en": "Type of clock that uses certain resonance frequencies of atoms (usually caesium or rubidium) to keep time with extreme accuracy. In conventional caesium and rubidium clocks, the electronic oscillator is regulated using microwave radiation. Only when this radiation is maintained at a highly specific frequency will it induce the quantum transition (energy change) of the caesium or rubidium atoms. In such a clock, these quantum transitions are observed and maintained in a feedback loop that trims the frequency of the electromagnetic radiation; like the recurrent events in other types of clocks, these waves are then counted.",
+      "lv": "Pulkstenis, kas ārkārtīgi precīzai laika mērīšanai izmanto noteiktas atomu, parasti cēzija vai rubīdija, rezonanses frekvences. Parastajos cēzija un rubīdija pulksteņos elektroniskā oscilatora darbību regulē ar mikroviļņu starojumu. Tikai ļoti precīzi noteikta starojuma frekvence izraisa cēzija vai rubīdija atomu kvantu pāreju jeb enerģijas izmaiņu. Pulkstenis novēro šīs pārejas un ar atgriezeniskās saites palīdzību pieregulē starojuma frekvenci. Pēc tam svārstības tiek skaitītas, līdzīgi kā citos pulksteņos skaita citus regulāri atkārtojošos notikumus."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Alus",
+      "en": "Base",
+      "lv": "Bāze"
+    },
+    "definition": {
+      "et": "Aine, mis võib siduda vesinikiooni ehk prootoni. Vees suurendavad alused hüdroksiidioonide (OH⁻) kontsentratsiooni. Need võivad muuta indikaatorite värvust, näiteks värvida punase lakmuspaberi siniseks, reageerida hapetega sooli moodustades ning kiirendada teatud keemilisi reaktsioone ehk toimida aluseliste katalüsaatoritena. Aluste hulka kuuluvad leelis- ja leelismuldmetallide, näiteks naatriumi ja kaltsiumi hüdroksiidid, samuti ammoniaagi ning selle orgaaniliste derivaatide amiinide vesilahused.",
+      "en": "A substance that can accept a hydrogen ion (a proton). In water, bases increase the concentration of hydroxide ions (OH⁻). They can change the colour of indicators (for example, turning red litmus paper blue), react with acids to form salts, and promote certain chemical reactions (base catalysis). Examples include the hydroxides of alkali and alkaline-earth metals, such as sodium and calcium, and aqueous solutions of ammonia or its organic derivatives (amines).",
+      "lv": "Viela, kas spēj piesaistīt ūdeņraža jonu jeb protonu. Ūdenī bāzes palielina hidroksīdjonu (OH⁻) koncentrāciju. Tās var mainīt indikatoru krāsu, piemēram, pārvērst sarkanu lakmusa papīru zilā, reaģēt ar skābēm, veidojot sāļus, un paātrināt noteiktas ķīmiskās reakcijas jeb darboties kā bāziskie katalizatori. Pie bāzēm pieder sārmu un sārmzemju metālu, piemēram, nātrija un kalcija, hidroksīdi, kā arī amonjaka un tā organisko atvasinājumu amīnu ūdens šķīdumi."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Messing",
+      "en": "Brass",
+      "lv": "Misiņš"
+    },
+    "definition": {
+      "et": "Vase ja tsingi sulam, mida hinnatakse vastupidavuse ja hea vormitavuse tõttu. Messingit on kasutatud juba antiikajast. Vanas kalamiinmenetluses kuumutati vaske koos tsingimaagi ja puusöega, et saada nende metallide sulam.",
+      "en": "An alloy of copper and zinc, recognised for its durability and ease of shaping. Brass has been used since antiquity. In the historical calamine process, copper was heated with zinc ore and charcoal to produce the alloy.",
+      "lv": "Vara un cinka sakausējums, ko augstu vērtē tā izturības un vieglās veidojamības dēļ. Misiņu izmanto jau kopš senatnes. Vēsturiskajā kalamīna paņēmienā sakausējumu ieguva, karsējot varu kopā ar cinka rūdu un kokoglēm."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Pronks",
+      "en": "Bronze",
+      "lv": "Bronza"
+    },
+    "definition": {
+      "et": "Traditsiooniliselt vase ja tina sulam. Üks tänapäeval levinud pronksi koostis on ligikaudu 88% vaske ja 12% tina. Pronksil on ajaloos erakordne tähtsus ning seda kasutatakse laialdaselt ka praegu. Tinapronksi kasutati Mesopotaamias juba 3. aastatuhandel e.m.a. Pronksiaeg algas eri piirkondades erineval ajal. Vase ja tina vahekord võis suuresti erineda: säilinud esemetes on vaske 67–95%. Keskajaks teati Euroopas juba, millised koostised annavad sulamile soovitud omadused.",
+      "en": "An alloy traditionally composed of copper and tin. One common modern bronze composition is about 88% copper and 12% tin. Bronze is of exceptional historical interest and still finds wide applications. Tin bronze was already in use in Mesopotamia in the 3rd millennium BCE. The Bronze Age began at different times in different regions. The proportions of copper and tin varied widely (from 67 to 95 percent copper in surviving artefacts), but, by the Middle Ages in Europe, certain proportions were known to yield specific properties.",
+      "lv": "Tradicionāli vara un alvas sakausējums. Viena no mūsdienās izplatītajām bronzas kompozīcijām satur aptuveni 88% vara un 12% alvas. Bronzai ir īpaša vēsturiska nozīme, un to joprojām plaši izmanto. Alvas bronzu Mezopotāmijā lietoja jau 3. gadu tūkstotī p.m.ē. Bronzas laikmets dažādos reģionos sākās atšķirīgā laikā. Vara un alvas attiecība varēja ievērojami atšķirties: saglabājušajos priekšmetos vara saturs ir 67–95%. Viduslaikos Eiropā jau zināja, kādas sastāvdaļu proporcijas dod vēlamās īpašības."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Katalüsaator",
+      "en": "Catalyst",
+      "lv": "Katalizators"
+    },
+    "definition": {
+      "et": "Aine, mis suurendab reaktsiooni kiirust, ise selle käigus ära kulumata. Ensüümid on looduslikud katalüsaatorid, mis võimaldavad paljusid elutähtsaid biokeemilisi reaktsioone.",
+      "en": "Any substance that increases the rate of a reaction without itself being consumed. Enzymes are naturally occurring catalysts responsible for many essential biochemical reactions.",
+      "lv": "Viela, kas palielina reakcijas ātrumu, pati reakcijā netiekot patērēta. Fermenti ir dabā sastopami katalizatori, kas nodrošina daudzas dzīvībai svarīgas bioķīmiskās reakcijas."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Karborund",
+      "en": "Carborundum",
+      "lv": "Karborunds"
+    },
+    "definition": {
+      "et": "Ränikarbiidi kaubamärk. Selle anorgaanilise ühendi avastas E. G. Acheson, kes sai sellele patendi 1893. aastal. Mõne ränikarbiidi vormi kristallstruktuur sarnaneb teemandi omaga. Ränikarbiid on äärmiselt kõva, kuigi jääb teemandile alla. Seda kasutatakse lõikamiseks, lihvimiseks ja poleerimiseks mõeldud abrasiivina, libisemist vähendava lisandina ning tulekindla materjalina.",
+      "en": "Trademark for silicon carbide, an inorganic compound discovered by E. G. Acheson; he received a patent on it in 1893. Some forms of silicon carbide have a crystal structure related to that of diamond, and silicon carbide is extremely hard, though less hard than diamond. It is used as an abrasive for cutting, grinding, and polishing, as an antislip additive, and as a refractory.",
+      "lv": "Silīcija karbīda preču zīme. Šo neorganisko savienojumu atklāja E. G. Ečesons, kurš 1893. gadā saņēma patentu. Dažām silīcija karbīda formām kristālstruktūra ir radniecīga dimanta struktūrai. Silīcija karbīds ir ārkārtīgi ciets, lai gan cietībā atpaliek no dimanta. To izmanto kā abrazīvu griešanai, slīpēšanai un pulēšanai, kā pretslīdes piedevu un kā ugunsizturīgu materiālu."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Kromatograafia",
+      "en": "Chromatography",
+      "lv": "Hromatogrāfija"
+    },
+    "definition": {
+      "et": "Segu koostisosade ehk lahustunud ainete eraldamise meetod, mis põhineb nende erineval jaotumisel liikuva ja paigalseisva faasi vahel. Liikuvaks faasiks on voolav vedelik või gaas, mis puutub kokku paigalseisva tahke aine või vedelikuga. Võib-olla oled näinud kromatograafiat siis, kui vesi satub paberile tehtud vildikajoonistusele: eri värvained võivad üksteisest eralduda, sest lahustuvad vees ja kinnituvad paberile erineval määral.",
+      "en": "Technique for separating the components, or solutes, of a mixture on the basis of the relative amounts of each solute distributed between a moving fluid stream, called the mobile phase, and a contiguous stationary phase. The mobile phase may be either a liquid or a gas, while the stationary phase is either a solid or a liquid. You may have seen chromatography at work when water splashes onto a marker drawing on paper: the different dyes can separate because they dissolve in the water and stick to the paper to different degrees.",
+      "lv": "Maisījuma sastāvdaļu jeb izšķīdušo vielu atdalīšanas metode, kuras pamatā ir to atšķirīgais sadalījums starp kustīgo un nekustīgo fāzi. Kustīgā fāze ir plūstošs šķidrums vai gāze, kas saskaras ar nekustīgu cietu vielu vai šķidrumu. Iespējams, esi redzējis hromatogrāfiju darbībā, kad ūdens uzšļakstās uz flomāstera zīmējuma: dažādās krāsvielas var atdalīties cita no citas, jo tās atšķirīgi šķīst ūdenī un pieķeras papīram."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Põlemine",
+      "en": "Combustion",
+      "lv": "Degšana"
+    },
+    "definition": {
+      "et": "Ainete kiire keemiline reaktsioon, tavaliselt hapnikuga, mille käigus eraldub soojust ja valgust. Kui soojust tekib kiiremini, kui seda keskkonda hajub, kuumenevad lähteained ja reaktsioon kiireneb. Näiteks tiku süütamisel kuumutab hõõrdumine tikupead. Selles olevad ained hakkavad reageerima ja eraldavad soojust kiiremini, kui seda hajub, ning tekib leek.",
+      "en": "A rapid chemical reaction between substances, typically with oxygen, producing heat and light. When heat is generated faster than it escapes, the reactants warm up and the reaction accelerates. A lighted match exemplifies combustion; friction heats the match head, chemicals react and generate more heat than can escape, resulting in a flame.",
+      "lv": "Ātra ķīmiska reakcija starp vielām, parasti ar skābekli, kurā izdalās siltums un gaisma. Ja siltums rodas ātrāk, nekā tas aizplūst apkārtējā vidē, reaģējošās vielas sasilst un reakcija paātrinās. Piemēram, aizdedzinot sērkociņu, berze sakarsē tā galviņu. Tajā esošās vielas sāk reaģēt un izdala siltumu ātrāk, nekā tas aizplūst, tāpēc rodas liesma."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Keemiline ühend",
+      "en": "Compound",
+      "lv": "Ķīmiskais savienojums"
+    },
+    "definition": {
+      "et": "Aine, mis on tekkinud kahe või enama erineva elemendi keemilisel ühinemisel kindlas vahekorras.",
+      "en": "A substance formed by the chemical combination of two or more different elements in definite proportions.",
+      "lv": "Viela, kas veidojusies, diviem vai vairākiem dažādiem elementiem ķīmiski savienojoties noteiktās proporcijās."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Korrosioon",
+      "en": "Corrosion",
+      "lv": "Korozija"
+    },
+    "definition": {
+      "et": "Materjalide, sageli metallide, näiteks raua või vase kahjustumine keemiliste või elektrokeemiliste reaktsioonide, enamasti oksüdeerumise tõttu. Korrosioon tekib siis, kui materjali pind reageerib keskkonna mõjurite, näiteks niiskuse ja hapnikuga. Metallide puhul on see iseeneslik looduslik protsess, mille käigus metall muutub stabiilsemateks ühenditeks, tavaliselt oksiidideks.",
+      "en": "The deterioration of materials, often metals such as iron or copper, through chemical or electrochemical reactions, commonly oxidation. It occurs when an exposed surface reacts with atmospheric agents such as moisture and oxygen. In metals it is a spontaneous natural process that converts the metal into more stable forms, typically oxides.",
+      "lv": "Materiālu, bieži metālu, piemēram, dzelzs vai vara, bojāšanās ķīmisku vai elektroķīmisku reakciju, parasti oksidēšanās, rezultātā. Korozija rodas, kad materiāla virsma reaģē ar apkārtējās vides vielām, piemēram, mitrumu un skābekli. Metāliem tas ir spontāns dabisks process, kurā metāls pārvēršas stabilākos savienojumos, parasti oksīdos."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Kristall",
+      "en": "Crystal",
+      "lv": "Kristāls"
+    },
+    "definition": {
+      "et": "Tahke aine, milles aatomid, ioonid või molekulid paiknevad korrapäraselt. Hästi väljakujunenud kristallitahud võivad peegeldada seda sisemist sümmeetriat. Kristallimist kasutatakse sageli ühendite puhastamiseks: need lahustatakse vedelikus ja lastakse seejärel uuesti kristalliseeruda, nii et paljud lisandid jäävad lahusesse.",
+      "en": "Any solid material in which the atoms, ions or molecules have an ordered arrangement; well-formed crystal faces can reflect this internal symmetry. Crystallisation is often used to purify compounds: they are dissolved in a liquid and then allowed to form crystals again, leaving many impurities in the liquid.",
+      "lv": "Cieta viela, kurā atomi, joni vai molekulas ir sakārtoti noteiktā kārtībā. Labi izveidojušās kristāla skaldnes var atspoguļot tā iekšējo simetriju. Kristalizāciju bieži izmanto savienojumu attīrīšanai: tos izšķīdina šķidrumā un pēc tam ļauj tiem atkal izkristalizēties, daudziem piemaisījumiem paliekot šķīdumā."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Tsüklotron",
+      "en": "Cyclotron",
+      "lv": "Ciklotrons"
+    },
+    "definition": {
+      "et": "Seade, mis kiirendab laetud aatomi- või subatomaarseid osakesi vahelduva elektrivälja abil, samal ajal kui püsiv magnetväli painutab nende liikumisteed. Esimese seda tüüpi osakestekiirendi töötasid 1930. aastate alguses välja Ameerika füüsikud Ernest Orlando Lawrence ja M. Stanley Livingston.",
+      "en": "Any of a class of devices that accelerates charged atomic or subatomic particles using an alternating electric field while a constant magnetic field bends their path. The first particle accelerator of this type was developed in the early 1930s by the American physicists Ernest Orlando Lawrence and M. Stanley Livingston.",
+      "lv": "Ierīce, kas paātrina lādētus atomus vai subatomāras daļiņas ar mainīgu elektrisko lauku, kamēr pastāvīgs magnētiskais lauks izliec to kustības trajektoriju. Pirmo šāda veida daļiņu paātrinātāju 20. gadsimta 30. gadu sākumā izstrādāja amerikāņu fiziķi Ernests Orlando Lourenss un M. Stenlijs Livingstons."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Venivus",
+      "en": "Ductility",
+      "lv": "Stiepjamība"
+    },
+    "definition": {
+      "et": "Materjali võime tõmbepinge mõjul jäädavalt kuju muuta, näiteks traadiks tõmbamisel. Enamik tavalisi teraseid on üsna venivad ning suudavad seetõttu leevendada kohalikke pingekontsentratsioone. Hapratel materjalidel, näiteks klaasil, see omadus puudub: need ei suuda pinget plastse deformeerumisega hajutada ja purunevad seetõttu kergesti.",
+      "en": "Capacity of a material to deform permanently under tensile stress, for example by being stretched into a wire. Most common steels, for example, are quite ductile and hence can accommodate local stress concentrations. Brittle materials, such as glass, cannot accommodate concentrations of stress because they lack ductility, and therefore fracture easily.",
+      "lv": "Materiāla spēja stiepes sprieguma ietekmē paliekoši mainīt formu, piemēram, materiālu izvelkot stieplē. Vairums parasto tēraudu ir samērā stiepjami, tāpēc tie spēj izlīdzināt vietējās sprieguma koncentrācijas. Trausliem materiāliem, piemēram, stiklam, šīs īpašības trūkst: tie nespēj mazināt spriegumu ar plastisku deformāciju un tāpēc viegli lūst."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Elektrolüüs",
+      "en": "Electrolysis",
+      "lv": "Elektrolīze"
+    },
+    "definition": {
+      "et": "Protsess, milles elektrivool juhitakse läbi aine, et kutsuda esile keemiline muutus. Saaduste hulgas võivad olla neutraalsed aatomid või uued molekulid.",
+      "en": "A process by which electric current is passed through a substance to drive a chemical change. The products can include neutral atoms or new molecules.",
+      "lv": "Process, kurā caur vielu laiž elektrisko strāvu, lai izraisītu ķīmiskas pārmaiņas. Tā rezultātā var rasties neitrāli atomi vai jaunas molekulas."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Elektromagnetkiirgus",
+      "en": "Electromagnetic radiation",
+      "lv": "Elektromagnētiskais starojums"
+    },
+    "definition": {
+      "et": "Klassikalises füüsikas energia levimine elektromagnetlainetena, näiteks raadiolainete, nähtava valguse või gammakiirgusena. Vaakumis levivad need lained valguse kiirusega, aines aga sõltub nende levimine selle aine omadustest. Elektromagnetlaines muutuvad elektri- ja magnetväli ajas ning on omavahel seotud. Need väljad on teineteisega ja laine levimissuunaga risti. Elektromagnetlainet iseloomustavad selle intensiivsus ning elektri- ja magnetvälja muutumise sagedus.",
+      "en": "In classical physics, the transfer of energy by electromagnetic waves, such as radio waves, visible light and gamma rays. These waves travel at the speed of light in a vacuum; their propagation through a material depends on that material. In such a wave, time-varying electric and magnetic fields are mutually linked with each other at right angles and perpendicular to the direction of motion. An electromagnetic wave is characterised by its intensity and the frequency of the time variation of the electric and magnetic fields.",
+      "lv": "Klasiskajā fizikā — enerģijas pārnese ar elektromagnētiskajiem viļņiem, piemēram, radioviļņiem, redzamo gaismu vai gamma starojumu. Vakuumā šie viļņi izplatās ar gaismas ātrumu, bet vielā to izplatīšanās ir atkarīga no vielas īpašībām. Elektromagnētiskajā vilnī elektriskais un magnētiskais lauks mainās laikā un ir savstarpēji saistīti. Abi lauki ir perpendikulāri viens otram un viļņa izplatīšanās virzienam. Elektromagnētisko vilni raksturo tā intensitāte un elektriskā un magnētiskā lauka svārstību frekvence."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Inertne",
+      "en": "Inert",
+      "lv": "Inerts"
+    },
+    "definition": {
+      "et": "Antud tingimustes keemiliselt mittereageeriv.",
+      "en": "Chemically unreactive under the stated conditions.",
+      "lv": "Tāds, kas dotajos apstākļos ķīmiski nereaģē."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Infrapunakiirgus",
+      "en": "Infrared light",
+      "lv": "Infrasarkanais starojums"
+    },
+    "definition": {
+      "et": "Elektromagnetkiirguse spektri osa nähtava valguse pikema lainepikkusega ehk punase otsa ja mikrolainete vahel. Silmale on see nähtamatu, kuid nahal võib seda tajuda soojusena.",
+      "en": "Portion of the electromagnetic spectrum that extends from the long wavelength, or red, end of the visible-light range to the microwave range. Invisible to the eye, it can be detected as a sensation of warmth on the skin.",
+      "lv": "Elektromagnētiskā spektra daļa starp redzamās gaismas garo viļņu jeb sarkano galu un mikroviļņiem. Acij tā nav redzama, taču uz ādas to var sajust kā siltumu."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Isolaator",
+      "en": "Insulator",
+      "lv": "Izolators"
+    },
+    "definition": {
+      "et": "Aine, mis takistab tugevalt elektrivoolu või soojuse levimist. Kuigi elektriisolaatorit peetakse sageli mittejuhtivaks materjaliks, on täpsem öelda, et see juhib elektrit halvasti ehk selle elektritakistus on suur.",
+      "en": "Any of various substances that strongly resist the flow of electric current or heat. Although an electrical insulator is ordinarily thought of as a nonconducting material, it is in fact better described as a poor conductor or a substance of high resistance to the flow of electric current.",
+      "lv": "Viela, kas spēcīgi kavē elektriskās strāvas vai siltuma plūsmu. Lai gan elektrisko izolatoru bieži uzskata par materiālu, kas nevada strāvu, precīzāk būtu teikt, ka tas strāvu vada slikti jeb tam ir liela elektriskā pretestība."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Ioon",
+      "en": "Ion",
+      "lv": "Jons"
+    },
+    "definition": {
+      "et": "Aatom või aatomite rühm, millel on ühe või mitme elektroni loovutamise või liitmise tõttu positiivne või negatiivne elektrilaeng.",
+      "en": "An atom or group of atoms that has a positive or negative electric charge from losing or gaining one or more electrons.",
+      "lv": "Atoms vai atomu grupa, kam viena vai vairāku elektronu atdošanas vai pievienošanas dēļ ir pozitīvs vai negatīvs elektriskais lādiņš."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Isotoobid",
+      "en": "Isotopes",
+      "lv": "Izotopi"
+    },
+    "definition": {
+      "et": "Sama elemendi aatomid, mille tuumades on võrdne arv prootoneid, kuid erinev arv neutroneid. Nende keemilised omadused on tavaliselt väga sarnased, kuigi massierinevus võib mõjutada reaktsioonide kiirust ja muid omadusi.",
+      "en": "Atoms of the same element with the same number of protons but different numbers of neutrons. Their chemical properties are usually very similar, although differences in mass can affect reaction rates and other properties.",
+      "lv": "Viena un tā paša elementa atomi, kuru kodolos ir vienāds protonu skaits, bet atšķirīgs neitronu skaits. To ķīmiskās īpašības parasti ir ļoti līdzīgas, lai gan masas atšķirības var ietekmēt reakciju ātrumu un citas īpašības."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Gammakiir",
+      "en": "Gamma ray",
+      "lv": "Gamma stars"
+    },
+    "definition": {
+      "et": "Suure energiaga elektromagnetkiirguse footon, mida kiirgab sageli aatomituum. Ernest Rutherford võttis selle nimetuse kasutusele 1903. aastal pärast varaseid radioaktiivse kiirguse uuringuid. Nii nagu aatomite diskreetsed energiatasemed sõltuvad elektronide paigutusest, sõltuvad aatomituumade energiatasemed tuuma moodustavate prootonite ja neutronite paigutusest. Aatomite väliselektronidega seotud energiatasemete vahed jäävad sageli vahemikku 1–10 eV, tuumades aga enamasti vahemikku 1 keV kuni 10 MeV. Kui tuum läheb kõrgemalt energiatasemelt madalamale, võib see liigse energia äraandmiseks kiirata footoni. Tuuma energiatasemete vahedele vastavad footonite lainepikkused asuvad gammakiirguse piirkonnas.",
+      "en": "A photon of high-energy electromagnetic radiation, often emitted by an atomic nucleus. Ernest Rutherford introduced the name in 1903 following early studies of radioactive emissions. Just as atoms have discrete energy levels associated with different configurations of the orbiting electrons, atomic nuclei have energy level structures determined by the configurations of the protons and neutrons that constitute the nuclei. While energy differences involving the outer electrons of atoms are often in the 1–10 eV range, energy differences in nuclei usually fall in the 1 keV–10 MeV range. When a nucleus makes a transition from a high-energy level to a lower-energy level, a photon may be emitted to carry off the excess energy; nuclear energy-level differences correspond to photon wavelengths in the gamma-ray region.",
+      "lv": "Lielas enerģijas elektromagnētiskā starojuma fotons, ko bieži izstaro atoma kodols. Nosaukumu 1903. gadā ieviesa Ernests Rezerfords pēc agrīnajiem radioaktīvā starojuma pētījumiem. Tāpat kā atomu diskrētie enerģijas līmeņi ir saistīti ar elektronu izvietojumu, kodolu enerģijas līmeņus nosaka tos veidojošo protonu un neitronu konfigurācija. Atomu ārējo elektronu enerģijas līmeņu starpības bieži ir 1–10 eV, bet kodolos tās parasti ir no 1 keV līdz 10 MeV. Kodols, pārejot no augstāka enerģijas līmeņa uz zemāku, var izstarot fotonu, kas aiznes lieko enerģiju. Kodolu enerģijas līmeņu starpībām atbilstošie fotonu viļņu garumi atrodas gamma starojuma diapazonā."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Sepistatav",
+      "en": "Malleable",
+      "lv": "Kaļams"
+    },
+    "definition": {
+      "et": "Selline, mille kuju saab muuta haamriga tagudes või valtside surve abil, näiteks leheks õhendades.",
+      "en": "Capable of being extended or shaped by beating with a hammer or by the pressure of rollers.",
+      "lv": "Tāds, ko var izplest vai veidot ar āmura sitieniem vai veltņu spiedienu, piemēram, izveidot plānā loksnē."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Metallurgia",
+      "en": "Metallurgy",
+      "lv": "Metalurģija"
+    },
+    "definition": {
+      "et": "Teadus ja oskuste kogum metallide eraldamisest maakidest ning nende omaduste muutmisest praktiliseks kasutamiseks. Metallurgia uurib metallide keemilisi ja füüsikalisi omadusi, aatomstruktuuri ning sulamite valmistamise põhimõtteid. Füüsikaline metallurgia keskendub kasulike metalltoodete loomisele, parandades nende omadusi legeerimise ja termotöötluse abil. Aja jooksul on metallurgia arenenud käsitööst teadusharuks, mis ühendab keemilise termodünaamika, kineetika ja keemiatehnika teadmisi.",
+      "en": "The science and art of extracting metals from their ores and modifying them for practical use. It involves studying the chemical, physical, and atomic properties and structures of metals, as well as the principles of combining metals to create alloys. Physical metallurgy focuses on creating useful metal products, with their properties enhanced through alloying and heat treatment. It has evolved from a craft to a scientific discipline, incorporating chemical thermodynamics, kinetics, and chemical engineering.",
+      "lv": "Zinātne un praktisko prasmju kopums metālu iegūšanai no rūdām un to īpašību pārveidošanai praktiskām vajadzībām. Metalurģija pēta metālu ķīmiskās un fizikālās īpašības, atomāro uzbūvi un sakausējumu veidošanas principus. Fizikālā metalurģija pievēršas noderīgu metāla izstrādājumu radīšanai, uzlabojot to īpašības ar leģēšanu un termisko apstrādi. Laika gaitā metalurģija no amatniecības pārtapusi par zinātnes nozari, kas ietver ķīmisko termodinamiku, kinētiku un ķīmijas inženierzinātnes."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Mineraal",
+      "en": "Mineral",
+      "lv": "Minerāls"
+    },
+    "definition": {
+      "et": "Looduslik ühtlane tahke aine, millel on kindel keemiline koostis ja väga korrapärane aatomite paigutus. Mineraalid tekivad tavaliselt anorgaaniliste protsesside käigus. Tuntakse mitu tuhat mineraaliliiki, millest umbes sada moodustavad kivimite peamised koostisosad. Neid nimetatakse kivimit moodustavateks mineraalideks.",
+      "en": "Naturally occurring homogeneous solid with a definite chemical composition and a highly ordered atomic arrangement; it is usually formed by inorganic processes. There are several thousand known mineral species, about 100 of which constitute the major mineral components of rocks; these are the so-called rock-forming minerals.",
+      "lv": "Dabā sastopama viendabīga cieta viela ar noteiktu ķīmisko sastāvu un ļoti sakārtotu atomu izvietojumu. Minerāli parasti rodas neorganiskos procesos. Ir zināmi vairāki tūkstoši minerālu sugu, no kurām aptuveni simts veido iežu galvenās sastāvdaļas. Tos sauc par iežus veidojošiem minerāliem."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Mineraalõli",
+      "en": "Mineral oil",
+      "lv": "Minerāleļļa"
+    },
+    "definition": {
+      "et": "Selge värvitu õline vedelik, mida saadakse nafta destilleerimise kõrvalsaadusena. Meditsiinis kasutatakse mineraalõli lahtistina ja nahka pehmendava ainena. Sellel on ka palju tööstuslikke rakendusi: näiteks kasutatakse seda juukselakkides ning lahusti, määrdeaine ja isolaatorina.",
+      "en": "A clear, colourless, oily liquid that is a by-product of the distillation of petroleum. Mineral oil is used in medicine as a laxative and as an emollient. Mineral oil also has a variety of industrial uses, including use in hair sprays and as a solvent, lubricant, and insulator.",
+      "lv": "Dzidrs, bezkrāsains, eļļains šķidrums, ko iegūst kā naftas destilācijas blakusproduktu. Medicīnā minerāleļļu izmanto kā caurejas līdzekli un ādu mīkstinošu vielu. Tai ir arī dažādi rūpnieciski lietojumi: to izmanto matu lakās un kā šķīdinātāju, smērvielu un izolatoru."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Mischmetall",
+      "en": "Misch metal",
+      "lv": "Mišmetāls"
+    },
+    "definition": {
+      "et": "Muutliku koostisega sulam, milles on tavaliselt umbes 50% tseeriumi, 25% lantaani, 15% neodüümi ning 10% teisi haruldasi muldmetalle ja rauda. Mischmetalli on toodetud üsna suures mahus alates 1900. aastate algusest kui peamist kaubanduslikku haruldaste muldmetallide segu. Rauaga legeeritud mischmetalli kasutatakse tulemasinate ja sarnaste seadmete tulekivina ehk sädemeid tekitava materjalina. Seda kasutatakse ka mitmesugustest sulamitest ja elektronlampidest hapniku eemaldamiseks. Magneesiumisulamite lisandina suurendab see tugevust ja roomavuskindlust.",
+      "en": "An alloy with a variable composition, typically about 50 percent cerium, 25 percent lanthanum, 15 percent neodymium, and 10 percent other rare-earth metals and iron. Misch metal has been produced on a relatively large scale since the early 1900s as the primary commercial form of mixed rare-earth metals. Misch metal alloyed with iron is the flint (spark-producing agent) in cigarette lighters and similar devices. Misch metal is also used as a deoxidiser in various alloys and to remove oxygen in vacuum tubes. As an alloying agent in magnesium, it contributes to high strength and creep resistance.",
+      "lv": "Mainīga sastāva sakausējums, kas parasti satur apmēram 50% cērija, 25% lantāna, 15% neodīma un 10% citu retzemju metālu un dzelzs. Kopš 20. gadsimta sākuma mišmetālu ražo samērā lielos apjomos kā galveno retzemju metālu maisījuma tirdzniecības formu. Ar dzelzi leģētu mišmetālu izmanto šķiltavu un līdzīgu ierīču kramiņos dzirksteļu radīšanai. To izmanto arī skābekļa atdalīšanai no dažādiem sakausējumiem un elektronu lampām. Kā magnija sakausējumu piedeva tas palielina izturību un pretestību šļūdei."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Mohsi skaala",
+      "en": "Mohs scale",
+      "lv": "Mosa skala"
+    },
+    "definition": {
+      "et": "Sileda pinna kriimustus- või kulumiskindluse ligikaudne mõõdupuu. Skaala koostas 1812. aastal saksa mineraloog Friedrich Mohs. Mineraali kõvadus määratakse selle järgi, kas teadaoleva või kokkuleppelise kõvadusega aine suudab selle pinda kriimustada. Skaala ulatub talgist, mille kõvadus on 1, teemandini, mille kõvadus on 10.",
+      "en": "Rough measure of the resistance of a smooth surface to scratching or abrasion, expressed in terms of a scale devised (1812) by the German mineralogist Friedrich Mohs. The Mohs hardness of a mineral is determined by observing whether its surface is scratched by a substance of known or defined hardness. The scale runs from talc at 1 to diamond at 10.",
+      "lv": "Aptuvens gludas virsmas noturības mērs pret skrāpēšanu vai nodilumu. Skalu 1812. gadā izveidoja vācu mineralogs Frīdrihs Moss. Minerāla cietību nosaka, pārbaudot, vai tā virsmu var ieskrāpēt ar vielu, kuras cietība ir zināma vai noteikta pēc vienošanās. Skala sākas ar talku, kura cietība ir 1, un beidzas ar dimantu, kura cietība ir 10."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Molekul",
+      "en": "Molecule",
+      "lv": "Molekula"
+    },
+    "definition": {
+      "et": "Elektriliselt neutraalne kahe või enama aatomi rühm, mida hoiavad koos keemilised sidemed. Molekul on molekulaarse aine väikseim üksus, mis säilitab selle koostise. Kõik ained ei koosne eraldiseisvatest molekulidest.",
+      "en": "An electrically neutral group of two or more atoms joined by chemical bonds. A molecule is the smallest unit of a molecular substance that retains its composition; not all substances consist of separate molecules.",
+      "lv": "Elektriski neitrāla divu vai vairāku atomu grupa, ko kopā satur ķīmiskās saites. Molekula ir mazākā molekulāras vielas vienība, kas saglabā tās sastāvu. Ne visas vielas sastāv no atsevišķām molekulām."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Tuumaenergia",
+      "en": "Nuclear energy",
+      "lv": "Kodolenerģija"
+    },
+    "definition": {
+      "et": "Energia, mida vabaneb suurel hulgal aatomituumas toimuvates protsessides. Tuum moodustab aatomi tiheda keskosa. Tuumaenergia erineb teiste aatomiga seotud nähtuste, näiteks tavaliste keemiliste reaktsioonide energiast: viimastes osalevad ainult aatomi elektronid. Üks võimalus tuumaenergiat vabastada on juhitav tuumalõhustumine reaktorites, millega toodetakse elektrit paljudes maailma paikades. Teine võimalik elektrienergia allikas on juhitav tuumasüntees, mille rakendamist elektrijaamades alles arendatakse.",
+      "en": "Energy that is released in significant amounts in processes that affect atomic nuclei, the dense cores of atoms. It is distinct from the energy of other atomic phenomena such as ordinary chemical reactions, which involve only the orbital electrons of atoms. One method of releasing nuclear energy is by controlled nuclear fission in devices called reactors, which now operate in many parts of the world for the production of electricity. Controlled nuclear fusion is another potential source of electricity and is still being developed for power generation.",
+      "lv": "Enerģija, kas lielā daudzumā izdalās procesos, kuri skar atomu kodolus — atomu blīvo centrālo daļu. Tā atšķiras no citu atomāro procesu, piemēram, parastu ķīmisko reakciju, enerģijas, jo šādās reakcijās piedalās tikai atomu elektroni. Viens veids, kā atbrīvot kodolenerģiju, ir vadāma kodoldalīšanās reaktoros, kuros daudzviet pasaulē ražo elektrību. Vēl viens iespējams elektroenerģijas avots ir vadāma kodolsintēze, taču tās izmantošanu elektrostacijās vēl izstrādā."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Tuumalõhustumine",
+      "en": "Nuclear fission",
+      "lv": "Kodoldalīšanās"
+    },
+    "definition": {
+      "et": "Raske aatomituuma, näiteks uraani- või plutooniumituuma lõhustumine väiksemateks tuumadeks. Protsessis vabaneb palju energiat ja tavaliselt ka neutroneid.",
+      "en": "The splitting of a heavy atomic nucleus, such as uranium or plutonium, into smaller nuclei. The process releases a large amount of energy and usually also emits neutrons.",
+      "lv": "Smaga atoma kodola, piemēram, urāna vai plutonija kodola, sadalīšanās mazākos kodolos. Šajā procesā izdalās daudz enerģijas un parasti arī neitroni."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Tuumasüntees",
+      "en": "Nuclear fusion",
+      "lv": "Kodolsintēze"
+    },
+    "definition": {
+      "et": "Reaktsioon, milles kerged aatomituumad ühinevad raskemateks tuumadeks. Mõnikord eraldub seejuures ka teisi osakesi. Üks tuntumaid näiteid on Päikeses toimuv reaktsioonide ahel, kus vesinikutuumadest moodustub heelium ja vabaneb tohutult energiat.",
+      "en": "A reaction in which light atomic nuclei combine to form heavier nuclei, sometimes also emitting other particles. One of the most well-known examples is the chain of reactions in the Sun in which hydrogen nuclei fuse to form helium, releasing huge amounts of energy.",
+      "lv": "Reakcija, kurā viegli atomu kodoli apvienojas smagākos kodolos. Dažkārt vienlaikus izdalās arī citas daļiņas. Viens no pazīstamākajiem piemēriem ir reakciju ķēde Saulē, kurā ūdeņraža kodoli saplūst, veidojot hēliju un atbrīvojot milzīgu enerģijas daudzumu."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Oksiid",
+      "en": "Oxide",
+      "lv": "Oksīds"
+    },
+    "definition": {
+      "et": "Hapniku ühend ühe teise elemendiga, milles hapniku oksüdatsiooniaste on tavaliselt −2. Näited on raud(III)oksiid (Fe₂O₃) ja süsinikdioksiid (CO₂). Paljud elemendid moodustavad rohkem kui ühe oksiidi.",
+      "en": "A compound of oxygen with one other element, with oxygen usually in the −2 oxidation state. Examples include iron(III) oxide (Fe₂O₃) and carbon dioxide (CO₂). Many elements form more than one oxide.",
+      "lv": "Skābekļa savienojums ar vienu citu elementu, kurā skābekļa oksidēšanas pakāpe parasti ir −2. Piemēri ir dzelzs(III) oksīds (Fe₂O₃) un oglekļa dioksīds (CO₂). Daudzi elementi veido vairāk nekā vienu oksīdu."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Paramagnetism",
+      "en": "Paramagnetism",
+      "lv": "Paramagnētisms"
+    },
+    "definition": {
+      "et": "Magnetismi liik, mis iseloomustab materjale, mida tugev magnet nõrgalt ligi tõmbab. Nähtusele andis nime Briti teadlane Michael Faraday, kes hakkas seda põhjalikult uurima 1845. aastal. Paljud elemendid ja ühendid on paramagnetilised.",
+      "en": "Kind of magnetism characteristic of materials weakly attracted by a strong magnet, named and extensively investigated by the British scientist Michael Faraday beginning in 1845. Many elements and compounds are paramagnetic.",
+      "lv": "Magnētisma veids, kas raksturīgs materiāliem, kurus spēcīgs magnēts vāji pievelk. Nosaukumu ieviesa britu zinātnieks Maikls Faradejs, kurš šo parādību plaši pētīja, sākot ar 1845. gadu. Daudzi elementi un savienojumi ir paramagnētiski."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Flogiston",
+      "en": "Phlogiston",
+      "lv": "Flogistons"
+    },
+    "definition": {
+      "et": "Varases keemiateoorias oletatud tule algaine, mida arvati leiduvat kõigis põlevates ainetes. Selle käsitluse järgi tähendas põlemine flogistoni vabanemist ning järele jäi flogistonist vabanenud aine tuha või muu jäägina.",
+      "en": "In early chemical theory, hypothetical principle of fire, of which every combustible substance was in part composed. In this view, the phenomenon of burning was caused by the liberation of phlogiston, with the dephlogisticated substance left as an ash or residue.",
+      "lv": "Agrīnajā ķīmijas teorijā — hipotētiska uguns substance, ko uzskatīja par visu degošo vielu sastāvdaļu. Saskaņā ar šo priekšstatu degšanu izraisīja flogistona izdalīšanās, bet no flogistona atbrīvojusies viela palika pāri pelnu vai cita atlikuma veidā."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Fotoelement",
+      "en": "Photoelectric cell",
+      "lv": "Fotoelements"
+    },
+    "definition": {
+      "et": "Seade, mille elektrilised omadused muutuvad valguse toimel. Üks fotoelemendi tüüp on elektronlamp, milles valgustundlik katood kiirgab valgustamisel elektrone ja anood kogub need kokku. Erinevad katoodimaterjalid on tundlikud spektri eri piirkondade, näiteks ultraviolett-, infrapuna- või nähtava valguse suhtes. Pimedas on vool väike. Valgustamisel vabanevad elektronid, mida anood ligi tõmbab, ning tekib vool, mille tugevus on võrdeline valguse intensiivsusega. Selliseid lampe on kasutatud juhtimissüsteemides: valguskiire katkestamine avab vooluahela ja käivitab relee, mis omakorda annab toite mehhanismile, mis teeb soovitud toimingu, näiteks avab ukse. Neid on kasutatud ka fotomeetrias ja spektroskoopias.",
+      "en": "A device that responds electrically to light. One type is an electron tube with a photosensitive cathode that emits electrons when illuminated and an anode for collecting the emitted electrons. Various cathode materials are sensitive to specific spectral regions, such as ultraviolet, infrared, or visible light. In darkness, there is little current; illumination releases electrons that are attracted to the anode, producing a current proportional to the intensity of the light. Such tubes have been used in control systems, where interrupting a beam of light opens a circuit, actuating a relay that, in turn, supplies power to a mechanism that brings about the desired operation, such as the opening of a door. They have also been used in photometry and in spectroscopy.",
+      "lv": "Ierīce, kas elektriski reaģē uz gaismu. Viens fotoelementu veids ir elektronu lampa, kurā gaismjutīgs katods apgaismojuma ietekmē izstaro elektronus, bet anods tos savāc. Dažādi katoda materiāli ir jutīgi pret dažādām spektra daļām, piemēram, ultravioleto, infrasarkano vai redzamo gaismu. Tumsā strāva ir neliela. Apgaismojums atbrīvo elektronus, kurus pievelk anods, radot gaismas intensitātei proporcionālu strāvu. Šādas lampas ir izmantotas vadības sistēmās: gaismas stara pārtraukšana atver elektrisko ķēdi un iedarbina releju, kas savukārt pievada strāvu mehānismam, kurš veic vajadzīgo darbību, piemēram, atver durvis. Tās ir izmantotas arī fotometrijā un spektroskopijā."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Footon",
+      "en": "Photon",
+      "lv": "Fotons"
+    },
+    "definition": {
+      "et": "Elektromagnetkiirguse väike energiapakett ehk kvant. Mõiste sai alguse Albert Einsteini 1905. aasta fotoefekti seletusest, milles ta pakkus, et valgus kannab energiat eraldiseisvate pakettidena. Sellele oli teed rajanud saksa füüsik Max Planck, kes selgitas, et soojuskiirgust kiiratakse ja neelatakse kindlate portsjonite ehk kvantidena. Mõiste levis laialdaselt pärast seda, kui USA füüsik Arthur H. Compton näitas 1923. aastal röntgenikiirguse osakestelist olemust. Gilbert N. Lewis pakkus 1926. aastal välja nimetuse footon, mis tuleb kreeka sõnadest phōs ja phōtos, „valgus”. Footoni energia sõltub kiirguse sagedusest: footoneid leidub kõikvõimalike energiatega, alates suure energiaga gamma- ja röntgenikiirgusest ning lõpetades nähtava valguse, väikese energiaga infrapunakiirguse ja raadiolainetega. Vaakumis liiguvad kõik footonid valguse kiirusega.",
+      "en": "Minute energy packet of electromagnetic radiation. The concept originated in 1905 in Albert Einstein’s explanation of the photoelectric effect, in which he proposed the existence of discrete energy packets during the transmission of light. Earlier, the German physicist Max Planck had prepared the way for the concept by explaining that heat radiation is emitted and absorbed in distinct units, or quanta. The concept came into general use after the U.S. physicist Arthur H. Compton demonstrated the corpuscular nature of X-rays in 1923. Gilbert N. Lewis proposed the term photon (from Greek phōs, phōtos, “light”) in 1926. The energy of a photon depends on radiation frequency; there are photons of all energies from high-energy gamma- and X-rays, through visible light, to low-energy infrared and radio waves. In a vacuum, all photons travel at the speed of light.",
+      "lv": "Neliela elektromagnētiskā starojuma enerģijas porcija jeb kvants. Jēdziens radās Alberta Einšteina 1905. gada fotoefekta skaidrojumā, kurā viņš ierosināja, ka gaisma pārnes enerģiju atsevišķās porcijās. Ceļu šai idejai bija sagatavojis vācu fiziķis Makss Planks, skaidrojot, ka siltumstarojumu izstaro un absorbē noteiktās porcijās jeb kvantos. Jēdziens kļuva plaši atzīts pēc tam, kad ASV fiziķis Arturs H. Komptons 1923. gadā pierādīja rentgenstarojuma daļiņu dabu. Gilberts N. Lūiss 1926. gadā ierosināja nosaukumu fotons, kas cēlies no grieķu vārdiem phōs un phōtos — „gaisma”. Fotona enerģija ir atkarīga no starojuma frekvences: fotoni aptver visu enerģiju diapazonu, no lielas enerģijas gamma un rentgenstarojuma līdz redzamajai gaismai, mazas enerģijas infrasarkanajam starojumam un radioviļņiem. Vakuumā visi fotoni pārvietojas ar gaismas ātrumu."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Pigimaak",
+      "en": "Pitchblende",
+      "lv": "Urāna piķarūda"
+    },
+    "definition": {
+      "et": "Uraanoksiidist koosneva mineraali uraniniidi massiivne must pigiläikeline vorm. See on üks peamisi uraanimaake ning sisaldab 50–80% uraani. Pigimaagist avastati esimest korda kolm keemilist elementi: uraani avastas 1789. aastal saksa keemik Martin Klaproth ning polooniumi ja raadiumi 1898. aastal Prantsusmaal töötanud teadlased Pierre ja Marie Curie.",
+      "en": "A massive, black, pitchy form of the uranium oxide mineral uraninite. It is one of the primary mineral ores of uranium, containing 50–80 percent of that element. Three chemical elements were first discovered in pitchblende: uranium by the German chemist Martin Klaproth in 1789, and polonium and radium by the French scientists Pierre and Marie Curie in 1898.",
+      "lv": "Urāna oksīda minerāla uraninīta masīva, melna forma ar piķim līdzīgu izskatu. Tā ir viena no galvenajām urāna rūdām un satur 50–80% urāna. Piķarūdā pirmoreiz atklāja trīs ķīmiskos elementus: urānu 1789. gadā atklāja vācu ķīmiķis Martins Klaprots, bet poloniju un rādiju 1898. gadā — Francijā strādājošie zinātnieki Pjērs un Marija Kirī."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Plaatinametall",
+      "en": "Platinum metal",
+      "lv": "Platīna grupas metāls"
+    },
+    "definition": {
+      "et": "Üks kuuest plaatinarühma metallist: ruteenium, roodium, pallaadium, osmium, iriidium või plaatina. Need paiknevad perioodilisustabeli 5. ja 6. perioodi 8.–10. rühmas.",
+      "en": "One of the six platinum-group metals: ruthenium, rhodium, palladium, osmium, iridium and platinum. They occupy Groups 8–10 in Periods 5 and 6 of the periodic table.",
+      "lv": "Viens no sešiem platīna grupas metāliem: rutēnijs, rodijs, pallādijs, osmijs, irīdijs vai platīns. Tie atrodas periodiskās tabulas 5. un 6. perioda 8.–10. grupā."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Radioaktiivsus",
+      "en": "Radioactivity",
+      "lv": "Radioaktivitāte"
+    },
+    "definition": {
+      "et": "Teatud ainete omadus, mille puhul ebastabiilsed aatomituumad kiirgavad iseeneslikult osakesi või elektromagnetkiirgust. Ebastabiilne tuum läheb lagunedes stabiilsemasse olekusse, eraldades osakesi või elektromagnetilist energiat. Mõiste „radioaktiivsus” võttis kasutusele Marie Curie.",
+      "en": "A property of specific types of matter that spontaneously emit particles or electromagnetic radiation from their unstable atomic nuclei. An unstable nucleus will decay into a more stable configuration through the emission of particles or electromagnetic energy. Marie Curie coined the term \"radioactivity\".",
+      "lv": "Noteiktu vielu īpašība, kas izpaužas kā spontāna daļiņu vai elektromagnētiskā starojuma izstarošana no nestabiliem atomu kodoliem. Nestabils kodols sabrūk, pārejot stabilākā stāvoklī un izstarojot daļiņas vai elektromagnētisko enerģiju. Terminu „radioaktivitāte” ieviesa Marija Kirī."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Haruldane muldmetall",
+      "en": "Rare-earth metal",
+      "lv": "Retzemju metāls"
+    },
+    "definition": {
+      "et": "Üks 17 elemendist, mille hulka kuuluvad skandium, ütrium ja 15 lantanoidi lantaanist luteetsiumini. Nende keemilised omadused on sarnased ning nad esinevad mineraalides sageli koos. Nimest hoolimata on mitu neist maakoores suhteliselt levinud.",
+      "en": "One of 17 elements: scandium, yttrium and the 15 lanthanides, from lanthanum to lutetium. They have similar chemical properties and often occur together in minerals. Despite their name, several are relatively abundant in Earth’s crust.",
+      "lv": "Viens no 17 elementiem, pie kuriem pieder skandijs, itrijs un 15 lantanoīdi no lantāna līdz lutēcijam. To ķīmiskās īpašības ir līdzīgas, un minerālos tie bieži sastopami kopā. Neraugoties uz nosaukumu, vairāki no tiem Zemes garozā ir samērā izplatīti."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Sool",
+      "en": "Salt",
+      "lv": "Sāls"
+    },
+    "definition": {
+      "et": "Ühend, mis koosneb positiivse laenguga ioonidest ehk katioonidest ja negatiivse laenguga ioonidest ehk anioonidest. Paljud soolad võivad tekkida happe ja aluse reaktsioonis, mida nimetatakse neutralisatsiooniks. Igapäevakeeles tähendab sool ka keedusoola ehk naatriumkloriidi. Sulanud olekus või vesilahuses saavad ioonid liikuda, mistõttu sool juhib elektrivoolu.",
+      "en": "A compound made up of positively charged ions (cations) and negatively charged ions (anions). Many salts can be formed by the reaction of an acid with a base, called neutralisation. The term also commonly means table salt, or sodium chloride. When molten or dissolved in water, the mobile ions allow a salt to conduct electricity.",
+      "lv": "Savienojums, kas sastāv no pozitīvi lādētiem joniem jeb katjoniem un negatīvi lādētiem joniem jeb anjoniem. Daudzi sāļi var veidoties skābes un bāzes reakcijā, ko sauc par neitralizāciju. Ikdienā ar vārdu „sāls” bieži saprot vārāmo sāli jeb nātrija hlorīdu. Kausējumā vai ūdens šķīdumā joni var pārvietoties, tāpēc sāls vada elektrisko strāvu."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Pooljuht",
+      "en": "Semiconductor",
+      "lv": "Pusvadītājs"
+    },
+    "definition": {
+      "et": "Materjal, mille elektrijuhtivus jääb juhi ja isolaatori vahele. Pooljuhtide juhtivus sõltub tugevasti temperatuurist, magnetväljast, valgustusest ja isegi väga väikesest lisandiaatomite hulgast.",
+      "en": "A material with electrical conductivity between that of a conductor and an insulator. Conductivity in semiconductors is highly sensitive to temperature, magnetic fields, illumination, and minute amounts of impurity atoms.",
+      "lv": "Materiāls, kura elektriskā vadītspēja ir starp vadītāja un izolatora vadītspēju. Pusvadītāju vadītspēja ir ļoti jutīga pret temperatūru, magnētisko lauku, apgaismojumu un pat niecīgu piemaisījumu atomu daudzumu."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Spektrijoon",
+      "en": "Spectral line",
+      "lv": "Spektrāllīnija"
+    },
+    "definition": {
+      "et": "Kitsas eristuv piirkond spektris kindlal lainepikkusel või sagedusel. Spektrijooned jagunevad kiirgus- ja neeldumisjoonteks. Kiirgamisel läheb ioon, aatom või molekul kõrgema energiaga olekust madalama energiaga olekusse ja kiirgab energiavahe footonina. Neeldumisel toimub vastupidine: ioon, aatom või molekul neelab footoni ning läheb madalama energiaga olekust kõrgema energiaga olekusse. Eraldiseisvat aatomit saab kirjeldada kindlate diskreetsete olekute abil, mida nimetatakse kvantolekuteks. Igal kvantolekul on kindel energia, kuigi mitmel olekul võib energia olla ühesugune. Neid olekuid ja nende energiatasemeid arvutatakse kvantmehaanika põhimõtete alusel.",
+      "en": "A narrow feature in a spectrum at a particular wavelength or frequency. Spectral lines come in two types: emission and absorption. In emission, the ion, atom, or molecule moves from a high-energy state to a low-energy state and emits the energy difference as a photon. In absorption, it is the reverse, with the atom, ion, or molecule absorbing a photon and moving from a low-energy state to a high-energy state. An isolated atom can be described in terms of certain discrete states called quantum states. Each quantum state has a definite energy associated with it, but several quantum states can have the same energy. These quantum states and their energy levels are calculated from the basic principles of quantum mechanics.",
+      "lv": "Šaura, atšķirama spektra josla pie noteikta viļņa garuma vai frekvences. Spektrāllīnijas iedala emisijas un absorbcijas līnijās. Emisijā jons, atoms vai molekula pāriet no augstāka enerģijas stāvokļa uz zemāku un enerģijas starpību izstaro fotona veidā. Absorbcijā notiek pretējais: jons, atoms vai molekula absorbē fotonu un pāriet no zemāka enerģijas stāvokļa uz augstāku. Atsevišķu atomu var aprakstīt ar noteiktiem diskrētiem stāvokļiem, ko sauc par kvantu stāvokļiem. Katram kvantu stāvoklim ir noteikta enerģija, lai gan vairākiem stāvokļiem tā var būt vienāda. Šos stāvokļus un to enerģijas līmeņus aprēķina pēc kvantu mehānikas pamatprincipiem."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Teras",
+      "en": "Steel",
+      "lv": "Tērauds"
+    },
+    "definition": {
+      "et": "Peamiselt rauast ja süsinikust koosnev sulam, milles süsinikusisaldus ulatub kuni 2%-ni. Süsinik suurendab raua kõvadust ja tugevust. Seetõttu on teras mitmekülgne materjal, mida kasutatakse muu hulgas ehituses ja tööstuses.",
+      "en": "An alloy consisting primarily of iron and carbon, with the carbon content ranging up to 2%. The addition of carbon enhances iron's hardness and strength, making steel a versatile material for various applications, including construction and manufacturing.",
+      "lv": "Sakausējums, kas sastāv galvenokārt no dzelzs un oglekļa un kurā oglekļa saturs nepārsniedz 2%. Ogleklis palielina dzelzs cietību un izturību, padarot tēraudu par daudzpusīgi izmantojamu materiālu, tostarp būvniecībā un rūpniecībā."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Stöhhiomeetria",
+      "en": "Stoichiometry",
+      "lv": "Stehiometrija"
+    },
+    "definition": {
+      "et": "Keemias elementide või ühendite reageerimisvahekordade määramine. Stöhhiomeetrilised seosed põhinevad aatomite ja elektrilaengu jäävusel, mida väljendavad tasakaalustatud reaktsioonivõrrandid.",
+      "en": "In chemistry, the determination of the proportions in which elements or compounds react with one another. The rules followed in the determination of stoichiometric relationships are based on the conservation of atoms and electric charge, as expressed in balanced chemical equations.",
+      "lv": "Ķīmijā — proporciju noteikšana, kādās elementi vai savienojumi savstarpēji reaģē. Stehiometrisko attiecību pamatā ir atomu un elektriskā lādiņa saglabāšanās, ko izsaka nolīdzināti ķīmisko reakciju vienādojumi."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Ülijuht",
+      "en": "Superconductor",
+      "lv": "Supravadītājs"
+    },
+    "definition": {
+      "et": "Materjal, mille elektritakistus kaob, kui see jahutatakse alla talle iseloomuliku üleminekutemperatuuri. See temperatuur on eri materjalidel erinev. Paljud metallilised ülijuhid vajavad temperatuuri alla temp(20K), kuid osa ülijuhte toimib märksa kõrgemal temperatuuril.",
+      "en": "A material that loses its electrical resistance when cooled below a characteristic transition temperature. This temperature varies between materials. Many metallic superconductors require temperatures below temp(20K), but other superconductors work at substantially higher temperatures.",
+      "lv": "Materiāls, kura elektriskā pretestība izzūd, to atdzesējot zem tam raksturīgās pārejas temperatūras. Dažādiem materiāliem šī temperatūra atšķiras. Daudziem metāliskiem supravadītājiem vajadzīga temperatūra zem temp(20K), bet citi darbojas ievērojami augstākā temperatūrā."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Sünteetiline",
+      "en": "Synthetic",
+      "lv": "Sintētisks"
+    },
+    "definition": {
+      "et": "Keemilise või tuumaprotsessi abil tehislikult toodetud. Sünteetiline aine võib esineda ka looduses.",
+      "en": "Produced artificially by a chemical or nuclear process. A synthetic substance may also occur naturally.",
+      "lv": "Mākslīgi iegūts ķīmiskā procesā vai kodolprocesā. Sintētiski iegūta viela var būt sastopama arī dabā."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Temperatuur",
+      "en": "Temperature",
+      "lv": "Temperatūra"
+    },
+    "definition": {
+      "et": "Keha soojusastet iseloomustav suurus, mida mõõdetakse termomeetriga. See on seotud aineosakeste soojusliikumise energiaga. SI-ühik on kelvin (K), kuid laialdaselt kasutatakse ka Celsiuse skaalat. Normaalsel õhurõhul külmub puhas vesi temperatuuril temp(0C) ja keeb temperatuuril temp(100C). Absoluutne null on temp(0K), madalaim võimalik temperatuur.",
+      "en": "A measure of hotness or coldness, measured with a thermometer. It is related to the energy of the thermal motion of particles in a substance. The SI unit is the kelvin (K); the Celsius scale is also widely used. At normal atmospheric pressure, pure water freezes at temp(0C) and boils at temp(100C). Absolute zero is temp(0K), the lowest possible temperature.",
+      "lv": "Lielums, kas raksturo, cik karsts vai auksts ir ķermenis, un ko mēra ar termometru. Tas ir saistīts ar vielas daļiņu siltumkustības enerģiju. SI mērvienība ir kelvins (K), taču plaši izmanto arī Celsija skalu. Normālā atmosfēras spiedienā tīrs ūdens sasalst pie temp(0C) un vārās pie temp(100C). Absolūtā nulle ir temp(0K) — zemākā iespējamā temperatūra."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Tõmbetugevus",
+      "en": "Tensile strength",
+      "lv": "Stiepes stiprība"
+    },
+    "definition": {
+      "et": "Suurim tõmbejõud, mida materjal suudab taluda, jagatuna selle algse ristlõikepindalaga. Tegemist on pingega, mida väljendatakse tavaliselt paskalites (Pa) või megapaskalites (MPa). Kuni voolavuspiirini on deformatsioon pöörduv. Sellest piirist suurema pinge korral tekib jääv deformatsioon. Paljudel venivatel materjalidel algab tõmbetugevuse saavutamisel kaela teke: proovikeha kitseneb ühes kohas ja puruneb hiljem selles piirkonnas.",
+      "en": "The maximum tensile force a material can withstand, divided by its original cross-sectional area. It is a stress, usually expressed in pascals (Pa) or megapascals (MPa). Below the yield strength, deformation is reversible. Above the yield strength, permanent deformation occurs. In many ductile materials, reaching the tensile strength marks the onset of necking, where a narrowed region develops before fracture.",
+      "lv": "Lielākais stiepes spēks, ko materiāls spēj izturēt, dalīts ar tā sākotnējo šķērsgriezuma laukumu. Tas ir spriegums, ko parasti izsaka paskālos (Pa) vai megapaskālos (MPa). Līdz tecēšanas robežai deformācija ir atgriezeniska, bet virs tās rodas paliekoša deformācija. Daudzos stiepjamos materiālos, sasniedzot stiepes stiprību, sāk veidoties sašaurinājums jeb kakliņš: paraugs vienā vietā kļūst tievāks un vēlāk tur pārtrūkst."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Transmutatsioon",
+      "en": "Transmutation",
+      "lv": "Transmutācija"
+    },
+    "definition": {
+      "et": "Ühe keemilise elemendi muundumine teiseks. Selleks peab muutuma prootonite arv aatomituumas. Transmutatsiooni võivad põhjustada tuumareaktsioonid või radioaktiivne lagunemine, näiteks alfa- või beetalagunemine. Ainult neutroni neeldumine muudab isotoopi; uus element võib tekkida siis, kui sellele järgneb sobiv lagunemine. Alkeemikud püüdsid kaua muuta tavalisi metalle, nagu elavhõbe, tina, vask ja plii, väärismetallideks — kullaks ja hõbedaks —, kuigi neil polnud ettekujutust aine aatomilisest ehitusest. Nende katsed viisid paljude tähtsate keemiliste reaktsioonide avastamiseni, kuid keemilised reaktsioonid ei suuda tekitada transmutatsiooniks vajalikke muutusi aatomituumas.",
+      "en": "Conversion of one chemical element into another. Transmutation requires a change in the number of protons in an atomic nucleus. It may result from a nuclear reaction or radioactive decay, such as alpha or beta decay. Neutron capture alone changes the isotope; it can lead to another element if followed by a suitable decay. Transmutation of base metals (such as mercury, tin, copper, lead) into precious metals (gold, silver) was long attempted by alchemists, who had no concept of the atomic nature of matter. Their experimentation led to discoveries of many important chemical reactions, but chemical reactions are not capable of effecting the nuclear changes required for transmutation.",
+      "lv": "Viena ķīmiskā elementa pārvēršanās citā. Lai tas notiktu, jāmainās protonu skaitam atoma kodolā. Transmutāciju var izraisīt kodolreakcija vai radioaktīvā sabrukšana, piemēram, alfa vai beta sabrukšana. Neitrona satveršana pati par sevi maina izotopu; cits elements var rasties, ja tai seko atbilstoša sabrukšana. Alķīmiķi ilgstoši centās parastos metālus, piemēram, dzīvsudrabu, alvu, varu un svinu, pārvērst dārgmetālos — zeltā un sudrabā —, lai gan viņiem nebija priekšstata par vielas atomāro uzbūvi. Viņu eksperimenti ļāva atklāt daudzas nozīmīgas ķīmiskās reakcijas, taču ķīmiskās reakcijas nespēj izraisīt transmutācijai nepieciešamās izmaiņas atoma kodolā."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Transuraan",
+      "en": "Transuranic element",
+      "lv": "Transurāna elements"
+    },
+    "definition": {
+      "et": "Keemiline element, mis asub perioodilisustabelis uraanist tagapool, s.t mille aatomnumber on suurem kui 92.",
+      "en": "Any of the chemical elements that lie beyond uranium in the periodic table—i.e., those with atomic numbers greater than 92.",
+      "lv": "Ķīmiskais elements, kas periodiskajā tabulā atrodas aiz urāna, tātad tā atomnumurs ir lielāks par 92."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Ultraviolettkiirgus",
+      "en": "Ultraviolet light",
+      "lv": "Ultravioletais starojums"
+    },
+    "definition": {
+      "et": "Elektromagnetkiirguse spektri osa nähtava valguse lühema lainepikkusega ehk violetse otsa ja röntgenikiirguse vahel. Inimsilm ultraviolettkiirgust ehk UV-kiirgust ei näe. Mõnele materjalile langedes võib see aga tekitada fluorestsentsi: materjal hakkab kiirgama väiksema energiaga elektromagnetkiirgust, näiteks nähtavat valgust. Paljud putukad suudavad ultraviolettkiirgust siiski näha.",
+      "en": "Portion of the electromagnetic spectrum extending from the violet, or short-wavelength, end of the visible light range to the X-ray region. Ultraviolet (UV) radiation is undetectable by the human eye, although, when it falls on certain materials, it may cause them to fluoresce—i.e., emit electromagnetic radiation of lower energy, such as visible light. Many insects, however, are able to see ultraviolet radiation.",
+      "lv": "Elektromagnētiskā spektra daļa starp redzamās gaismas īso viļņu jeb violeto galu un rentgenstarojumu. Cilvēka acs ultravioleto jeb UV starojumu neredz. Taču, krītot uz noteiktiem materiāliem, tas var izraisīt fluorescenci: materiāls sāk izstarot mazākas enerģijas elektromagnētisko starojumu, piemēram, redzamo gaismu. Daudzi kukaiņi ultravioleto starojumu spēj redzēt."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Poolestusaeg",
+      "en": "Half-life",
+      "lv": "Pussabrukšanas periods"
+    },
+    "definition": {
+      "et": "Aeg, mille jooksul laguneb pool proovis olevatest kindla radioaktiivse isotoobi tuumadest. Iga järgmise poolestusaja jooksul laguneb pool allesjäänud tuumadest.",
+      "en": "The time taken for half the nuclei of a particular radioactive isotope in a sample to decay. After each further half-life, half of the remaining nuclei decay.",
+      "lv": "Laiks, kurā sabrūk puse no paraugā esošajiem noteikta radioaktīvā izotopa kodoliem. Katrā nākamajā pussabrukšanas periodā sabrūk puse no atlikušajiem kodoliem."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Lineaarkiirendi",
+      "en": "Linear accelerator",
+      "lv": "Lineārais paātrinātājs"
+    },
+    "definition": {
+      "et": "Seade, mis kiirendab elektriväljade abil laetud osakesi piki sirget trajektoori. Kiired osakesed saab suunata märklauale, et uurida aatomituumi või tekitada uusi isotoope ja elemente.",
+      "en": "A device that accelerates charged particles along a straight path using electric fields. The fast particles can be directed at a target to study nuclei or produce new isotopes and elements.",
+      "lv": "Ierīce, kas ar elektrisko lauku palīdzību paātrina lādētas daļiņas pa taisnu trajektoriju. Ātrās daļiņas var virzīt uz mērķi, lai pētītu kodolus vai iegūtu jaunus izotopus un elementus."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Elektron",
+      "en": "Electron",
+      "lv": "Elektrons"
+    },
+    "definition": {
+      "et": "Väga kerge negatiivse elektrilaenguga subatomaarne osake. Aatomis paiknevad elektronid tuuma ümbritsevates piirkondades. Nende paigutus ja vastastikmõjud määravad suuresti, kuidas aatomid moodustavad keemilisi sidemeid ja osalevad reaktsioonides.",
+      "en": "A very light subatomic particle with a negative electric charge. In an atom, electrons occupy regions around the nucleus. Their arrangement and interactions largely determine how atoms form chemical bonds and take part in reactions.",
+      "lv": "Ļoti viegla subatomāra daļiņa ar negatīvu elektrisko lādiņu. Atomā elektroni atrodas apgabalos ap kodolu. To izvietojums un mijiedarbība lielā mērā nosaka, kā atomi veido ķīmiskās saites un piedalās reakcijās."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Prooton",
+      "en": "Proton",
+      "lv": "Protons"
+    },
+    "definition": {
+      "et": "Positiivse elektrilaenguga osake aatomituumas. Prootonite arv määrab, millise keemilise elemendi aatomiga on tegemist. Vesinik-1 tuum koosneb ühestainsast prootonist.",
+      "en": "A positively charged particle found in an atomic nucleus. The number of protons determines which chemical element an atom belongs to. A hydrogen-1 nucleus consists of a single proton.",
+      "lv": "Pozitīvi lādēta daļiņa atoma kodolā. Protonu skaits nosaka, kuram ķīmiskajam elementam atoms pieder. Ūdeņraža-1 kodols sastāv no viena vienīga protona."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Neutron",
+      "en": "Neutron",
+      "lv": "Neitrons"
+    },
+    "definition": {
+      "et": "Elektrilaenguta osake, mida leidub enamiku aatomite tuumades. Selle mass on veidi suurem kui prootonil. Sama elemendi aatomid, mille tuumades on erinev arv neutroneid, on selle elemendi eri isotoobid.",
+      "en": "A particle with no electric charge, found in most atomic nuclei. It has slightly more mass than a proton. Atoms of the same element with different numbers of neutrons are different isotopes.",
+      "lv": "Daļiņa bez elektriskā lādiņa, kas atrodama vairumā atomu kodolu. Tās masa ir nedaudz lielāka par protona masu. Viena un tā paša elementa atomi ar atšķirīgu neitronu skaitu ir dažādi šā elementa izotopi."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Radioaktiivne lagunemine",
+      "en": "Radioactive decay",
+      "lv": "Radioaktīvā sabrukšana"
+    },
+    "definition": {
+      "et": "Ebastabiilse aatomituuma iseeneslik muutumine, mille käigus vabaneb energiat osakeste või elektromagnetkiirgusena. Tuum võib muutuda teise elemendi tuumaks või kaotada liigset energiat ilma prootonite arvu muutmata. Lagunemissaadused võivad omakorda olla radioaktiivsed ja edasi laguneda.",
+      "en": "The spontaneous change of an unstable atomic nucleus, releasing energy as particles or electromagnetic radiation. The nucleus may change into that of another element or lose excess energy without changing its number of protons. The products may themselves be radioactive and undergo further decay.",
+      "lv": "Nestabila atoma kodola spontāna pārveidošanās, kurā enerģija izdalās daļiņu vai elektromagnētiskā starojuma veidā. Kodols var pārvērsties cita elementa kodolā vai zaudēt lieko enerģiju, nemainot protonu skaitu. Arī sabrukšanas produkti var būt radioaktīvi un turpināt sabrukt."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Alfalagunemine",
+      "en": "Alpha decay",
+      "lv": "Alfa sabrukšana"
+    },
+    "definition": {
+      "et": "Radioaktiivse lagunemise liik, mille puhul tuum kiirgab alfaosakese: kahest prootonist ja kahest neutronist koosneva osakese, mis on samasugune nagu heelium-4 aatomi tuum. Alfaosakestel on positiivne elektrilaeng ja neist koosneb alfakiirgus. Alfaosakese kiirgamisel väheneb aatomnumber kahe ja massiarv nelja võrra ning tekib teine keemiline element.",
+      "en": "A type of radioactive decay in which a nucleus emits an alpha particle: two protons and two neutrons bound together, identical to the nucleus of a helium-4 atom. Alpha particles carry a positive electric charge and form alpha radiation. Their emission reduces the atomic number by two and the mass number by four, producing a different chemical element.",
+      "lv": "Radioaktīvās sabrukšanas veids, kurā kodols izstaro alfa daļiņu: divus protonus un divus neitronus, kas saistīti kopā tāpat kā hēlija-4 atoma kodolā. Alfa daļiņām ir pozitīvs elektriskais lādiņš, un tās veido alfa starojumu. Izstarojot alfa daļiņu, atomnumurs samazinās par divām vienībām, bet masas skaitlis — par četrām, tāpēc rodas cits ķīmiskais elements."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Beetalagunemine",
+      "en": "Beta decay",
+      "lv": "Beta sabrukšana"
+    },
+    "definition": {
+      "et": "Radioaktiivse lagunemise liik, milles neutron muutub prootoniks või prooton neutroniks. Beeta-miinuslagunemisel kiirgab tuum elektroni ja antineutriino. Beeta-plusslagunemisel kiirgab see positroni ehk elektroni positiivse laenguga antiosakese ning neutriino. Väljunud elektrone või positrone nimetatakse beetaosakesteks ja neist koosneb beetakiirgus. Aatomnumber muutub ühe võrra, massiarv aga jääb samaks.",
+      "en": "A type of radioactive decay in which a neutron changes into a proton, or a proton changes into a neutron. In beta-minus decay, the nucleus emits an electron and an antineutrino. In beta-plus decay, it emits a positron (the electron’s positively charged antiparticle) and a neutrino. The emitted electrons or positrons are called beta particles and form beta radiation. The atomic number changes by one, while the mass number stays the same.",
+      "lv": "Radioaktīvās sabrukšanas veids, kurā neitrons pārvēršas protonā vai protons — neitronā. Beta mīnus sabrukšanā kodols izstaro elektronu un antineitrīno. Beta plus sabrukšanā tas izstaro pozitronu — elektrona pozitīvi lādēto antidaļiņu — un neitrīno. Izstarotos elektronus vai pozitronus sauc par beta daļiņām, un tie veido beta starojumu. Atomnumurs mainās par vienu, bet masas skaitlis paliek nemainīgs."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Aatomnumber",
+      "en": "Atomic number",
+      "lv": "Atomnumurs"
+    },
+    "definition": {
+      "et": "Prootonite arv aatomi tuumas, mida tähistatakse tavaliselt tähega Z. See määrab keemilise elemendi ja selle koha perioodilisustabelis. Näiteks iga süsinikuaatomi aatomnumber on 6.",
+      "en": "The number of protons in an atom’s nucleus, usually represented by Z. It identifies the chemical element and determines its place in the periodic table. For example, every carbon atom has an atomic number of 6.",
+      "lv": "Protonu skaits atoma kodolā, ko parasti apzīmē ar Z. Tas nosaka ķīmisko elementu un tā vietu periodiskajā tabulā. Piemēram, jebkura oglekļa atoma atomnumurs ir 6."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Massiarv",
+      "en": "Mass number",
+      "lv": "Masas skaitlis"
+    },
+    "definition": {
+      "et": "Prootonite ja neutronite koguarv aatomituumas, mida tähistatakse tavaliselt tähega A. Näiteks süsinik-14 tuumas on kuus prootonit ja kaheksa neutronit, seega on selle massiarv 14. Massiarv on osakeste täisarvuline hulk ning erineb elemendi suhtelisest aatommassist.",
+      "en": "The total number of protons and neutrons in an atomic nucleus, usually represented by A. For example, carbon-14 has six protons and eight neutrons, so its mass number is 14. It is a whole-number count of particles and is different from an element’s relative atomic mass.",
+      "lv": "Protonu un neitronu kopskaits atoma kodolā, ko parasti apzīmē ar A. Piemēram, oglekļa-14 kodolā ir seši protoni un astoņi neitroni, tāpēc tā masas skaitlis ir 14. Tas ir vesels skaitlis, kas norāda daļiņu skaitu, un atšķiras no elementa relatīvās atommasas."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Luminofoor",
+      "en": "Phosphor",
+      "lv": "Luminofors"
+    },
+    "definition": {
+      "et": "Materjal, mis kiirgab valgust, kui sellele antakse energiat, näiteks ultraviolettkiirguse või elektronkiirega. Luminofoore kasutatakse luminestsentslampides, paljudes LED-valgustites ja ekraanides. Kuigi luminofoori ingliskeelne nimetus phosphor sarnaneb fosfori nimega, ei pruugi luminofoor seda elementi sisaldada.",
+      "en": "A material that emits light when supplied with energy, for example by ultraviolet radiation or a beam of electrons. Phosphors are used in fluorescent lamps, many LED lights and display screens. Despite the similar name, a phosphor need not contain the element phosphorus.",
+      "lv": "Materiāls, kas izstaro gaismu, kad tam pievada enerģiju, piemēram, ar ultravioleto starojumu vai elektronu kūli. Luminoforus izmanto luminiscences lampās, daudzos LED gaismekļos un ekrānos. Lai gan luminofora angliskais nosaukums phosphor atgādina fosfora nosaukumu, luminoforam šis elements nav obligāti jāsatur."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Fluorestsents",
+      "en": "Fluorescence",
+      "lv": "Fluorescence"
+    },
+    "definition": {
+      "et": "Valguse kiirgamine ainest peaaegu kohe pärast elektromagnetkiirguse, sageli ultraviolettkiirguse neeldumist. Kui ergastav kiirgus lakkab, lõpeb helendumine tavaliselt peaaegu silmapilkselt. Fluorestsents aitab tekitada nähtavat valgust luminestsentslampides.",
+      "en": "Light emitted by a substance shortly after it absorbs electromagnetic radiation, often ultraviolet light. The emission normally stops almost immediately when the incoming radiation is removed. Fluorescence helps produce the visible light in fluorescent lamps.",
+      "lv": "Gaismas izstarošana no vielas gandrīz tūlīt pēc elektromagnētiskā starojuma, bieži ultravioletā starojuma, absorbcijas. Kad ierosinošo starojumu pārtrauc, spīdēšana parasti beidzas gandrīz uzreiz. Fluorescence palīdz radīt redzamo gaismu luminiscences lampās."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Oksüdeerumine",
+      "en": "Oxidation",
+      "lv": "Oksidēšanās"
+    },
+    "definition": {
+      "et": "Keemiline muutus, mille käigus aine loovutab elektrone. Tavaline näide on oksiidi teke metalli reageerimisel hapnikuga, kuid oksüdeerumine ei pea tingimata hõlmama hapnikku. Kui üks aine oksüdeerub, siis teine redutseerub.",
+      "en": "A chemical change involving the loss of electrons by a substance. A common example is the formation of an oxide when a metal reacts with oxygen, but oxidation does not always involve oxygen. Whenever one substance is oxidised, another is reduced.",
+      "lv": "Ķīmiska pārmaiņa, kurā viela atdod elektronus. Parasts piemērs ir oksīda veidošanās, metālam reaģējot ar skābekli, taču oksidēšanās ne vienmēr ir saistīta ar skābekli. Ja viena viela oksidējas, cita vienlaikus reducējas."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Redutseerumine",
+      "en": "Reduction",
+      "lv": "Reducēšanās"
+    },
+    "definition": {
+      "et": "Keemiline muutus, mille käigus aine liidab elektrone. Üks näide on hapniku eemaldamine metallioksiidist, et saada metall. Redutseerumine toimub koos oksüdeerumisega: ühe aine liidetud elektronid loovutab teine aine.",
+      "en": "A chemical change involving the gain of electrons by a substance. Removing oxygen from a metal oxide to obtain the metal is one example. Reduction occurs together with oxidation: the electrons gained by one substance are lost by another.",
+      "lv": "Ķīmiska pārmaiņa, kurā viela pievieno elektronus. Viens piemērs ir skābekļa atdalīšana no metāla oksīda, lai iegūtu metālu. Reducēšanās notiek kopā ar oksidēšanos: elektronus, ko viena viela pievieno, cita viela atdod."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Lantanoid",
+      "en": "Lanthanide",
+      "lv": "Lantanoīds"
+    },
+    "definition": {
+      "et": "Üks 15 metallilisest elemendist lantaanist luteetsiumini, mille aatomnumbrid on 57–71. Lantanoide nimetatakse ka lantaniidideks. Nende keemilised omadused on sarnased ning tavaliselt paigutatakse nad perioodilisustabeli põhiosa alla eraldi ritta. Koos skandiumi ja ütriumiga moodustavad nad haruldaste muldmetallide rühma.",
+      "en": "One of a series of 15 metallic elements, from lanthanum to lutetium (atomic numbers 57–71). Also called lanthanoids, they have similar chemical properties and are usually shown in a separate row below the main body of the periodic table. Together with scandium and yttrium, they form the rare-earth metals.",
+      "lv": "Viens no 15 metāliskiem elementiem no lantāna līdz lutēcijam, kuru atomnumuri ir 57–71. Lantanoīdus dēvē arī par lantanīdiem. To ķīmiskās īpašības ir līdzīgas, un periodiskajā tabulā tos parasti novieto atsevišķā rindā zem tabulas galvenās daļas. Kopā ar skandiju un itriju tie veido retzemju metālu grupu."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Aktinoid",
+      "en": "Actinide",
+      "lv": "Aktinoīds"
+    },
+    "definition": {
+      "et": "Üks 15 metallilisest elemendist aktiiniumist lavrentsiumini, mille aatomnumbrid on 89–103. Kõik need elemendid on radioaktiivsed. Aktinoide nimetatakse ka aktiniidideks ning tavaliselt paiknevad nad perioodilisustabelis eraldi reas lantanoidide all. Tuntud näited on uraan ja plutoonium.",
+      "en": "One of a series of 15 metallic elements, from actinium to lawrencium (atomic numbers 89–103). All are radioactive. Also called actinoids, they are usually shown in a separate row below the lanthanides in the periodic table. Uranium and plutonium are well-known examples.",
+      "lv": "Viens no 15 metāliskiem elementiem no aktīnija līdz lourensijam, kuru atomnumuri ir 89–103. Tie visi ir radioaktīvi. Aktinoīdus dēvē arī par aktinīdiem, un periodiskajā tabulā tos parasti novieto atsevišķā rindā zem lantanoīdiem. Pazīstami piemēri ir urāns un plutonijs."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Leelismetall",
+      "en": "Alkali metal",
+      "lv": "Sārmu metāls"
+    },
+    "definition": {
+      "et": "Üks perioodilisustabeli 1. rühma metallidest: liitium, naatrium, kaalium, rubiidium, tseesium või frantsium. Need on pehmed ja reaktsioonivõimelised metallid, mis moodustavad tavaliselt ühe positiivse laenguga ioone. Ka vesinik paikneb 1. rühmas, kuid see ei ole leelismetall.",
+      "en": "One of the metals in Group 1 of the periodic table: lithium, sodium, potassium, rubidium, caesium and francium. They are soft, reactive metals that usually form ions with one positive charge. Hydrogen is also placed in Group 1 but is not an alkali metal.",
+      "lv": "Viens no periodiskās tabulas 1. grupas metāliem: litijs, nātrijs, kālijs, rubīdijs, cēzijs vai francijs. Tie ir mīksti, reaģētspējīgi metāli, kas parasti veido jonus ar vienu pozitīvu lādiņu. Arī ūdeņradis atrodas 1. grupā, taču tas nav sārmu metāls."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Leelismuldmetall",
+      "en": "Alkaline-earth metal",
+      "lv": "Sārmzemju metāls"
+    },
+    "definition": {
+      "et": "Üks perioodilisustabeli 2. rühma metallidest: berüllium, magneesium, kaltsium, strontsium, baarium või raadium. Need on reaktsioonivõimelised elemendid, mis moodustavad tavaliselt kahe positiivse laenguga ioone. Nende omadused erinevad 1. rühma leelismetallide omadustest.",
+      "en": "One of the metals in Group 2 of the periodic table: beryllium, magnesium, calcium, strontium, barium and radium. They are reactive elements that usually form ions with two positive charges. Their properties differ from those of the alkali metals in Group 1.",
+      "lv": "Viens no periodiskās tabulas 2. grupas metāliem: berilijs, magnijs, kalcijs, stroncijs, bārijs vai rādijs. Tie ir reaģētspējīgi elementi, kas parasti veido jonus ar diviem pozitīviem lādiņiem. To īpašības atšķiras no 1. grupas sārmu metālu īpašībām."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Rasksulav metall",
+      "en": "Refractory metal",
+      "lv": "Grūti kūstošs metāls"
+    },
+    "definition": {
+      "et": "Väga kõrge sulamistemperatuuriga metall, mis sobib kasutamiseks tingimustes, kus tuleb taluda tugevat kuumust. Levinud näited on nioobium, molübdeen, tantaal, volfram ja reenium. Neid metalle ning nende sulameid kasutatakse näiteks kõrgtemperatuursetes ahjudes ja raketimootorites.",
+      "en": "A metal with a very high melting point, useful for applications that must withstand intense heat. Common examples are niobium, molybdenum, tantalum, tungsten and rhenium. These metals and their alloys are used in equipment such as high-temperature furnaces and rocket engines.",
+      "lv": "Metāls ar ļoti augstu kušanas temperatūru, kas noder apstākļos, kuros jāiztur liels karstums. Tipiski piemēri ir niobijs, molibdēns, tantāls, volframs un rēnijs. Šos metālus un to sakausējumus izmanto, piemēram, augsttemperatūras krāsnīs un raķešu dzinējos."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Destillatsioon",
+      "en": "Distillation",
+      "lv": "Destilācija"
+    },
+    "definition": {
+      "et": "Ainete eraldamise või puhastamise meetod, mille puhul vedelik aurustatakse ja aur seejärel jahutatakse, nii et see kondenseerub uuesti vedelikuks. Eraldamine on võimalik, sest eri ained aurustuvad erineva kergusega. Näiteks saab destilleerimisega eraldada vett selles lahustunud sooladest või suurendada ühe vedeliku osakaalu segus.",
+      "en": "A method of separating or purifying substances by vaporising a liquid and then cooling the vapour so that it condenses back into liquid. Separation is possible because substances differ in how readily they evaporate. For example, distillation can separate water from dissolved salts or concentrate one liquid in a mixture.",
+      "lv": "Vielu atdalīšanas vai attīrīšanas metode, kurā šķidrumu iztvaicē un pēc tam tvaiku atdzesē, lai tas atkal kondensētos šķidrumā. Atdalīšana ir iespējama tāpēc, ka dažādas vielas iztvaiko atšķirīgi viegli. Piemēram, ar destilāciju var atdalīt ūdeni no tajā izšķīdušiem sāļiem vai palielināt kāda šķidruma īpatsvaru maisījumā."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Poolmetall",
+      "en": "Metalloid",
+      "lv": "Pusmetāls"
+    },
+    "definition": {
+      "et": "Element, millel on nii metallidele kui ka mittemetallidele iseloomulikke omadusi. Näiteks germaanium näeb välja metalliline, kuid on habras ja käitub pooljuhina. Selles üldises keemilises tähenduses kasutatakse poolmetalli kohta ka nimetust metalloid.",
+      "en": "An element with some properties typical of metals and others typical of non-metals. For example, germanium has a metallic appearance but is brittle and behaves as a semiconductor. The term semimetal is also used in this general chemical sense.",
+      "lv": "Elements, kam piemīt gan metāliem, gan nemetāliem raksturīgas īpašības. Piemēram, germānijam ir metālisks izskats, taču tas ir trausls un darbojas kā pusvadītājs. Šajā vispārīgajā ķīmiskajā nozīmē līdzās nosaukumam pusmetāls lieto arī terminu metaloīds."
+    }
+  },
+  {
+    "attribute": {
+      "et": "Väärisgaas",
+      "en": "Noble gas",
+      "lv": "Cēlgāze"
+    },
+    "definition": {
+      "et": "Perioodilisustabeli 18. rühma element. Looduses esinevad selle rühma liikmed — heelium, neoon, argoon, krüptoon, ksenoon ja radoon — on värvitud ja väga väikese keemilise aktiivsusega gaasid. Rühma kuulub ka tehislikult toodetud oganessoon, mille makroskoopilisi omadusi pole mõõdetud.",
+      "en": "An element of Group 18 of the periodic table. The naturally occurring members—helium, neon, argon, krypton, xenon and radon—are colourless gases with very low chemical reactivity. The group also includes the artificially produced element oganesson, whose bulk properties have not been measured.",
+      "lv": "Periodiskās tabulas 18. grupas elements. Dabā sastopamie šīs grupas elementi — hēlijs, neons, argons, kriptons, ksenons un radons — ir bezkrāsainas gāzes ar ļoti zemu ķīmisko reaģētspēju. Grupā ietilpst arī mākslīgi iegūtais oganesons, kura makroskopiskās īpašības vēl nav izmērītas."
+    }
+  }
 ]
